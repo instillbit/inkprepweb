@@ -1,0 +1,6 @@
+{
+  "name": "UPSC MCQ Repository",
+  "description": "Structured repository of crawled UPSC MCQ questions, explanations, and metadata sourced from the mcqupsc.in sitemap with full-text search, topic indexing, and database-ready exports.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

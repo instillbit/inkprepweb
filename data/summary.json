@@ -1,0 +1,518 @@
+{
+  "generatedAt": "2026-12-27T12:50:06.013Z",
+  "sitemapUrlCount": 1438,
+  "quizPagesTotal": 836,
+  "quizPagesCrawled": 824,
+  "quizPagesErrored": 0,
+  "notesPagesTotal": 581,
+  "notesPagesIndexed": 581,
+  "randomPagesTotal": 17,
+  "randomPagesCrawled": 17,
+  "staticPagesTotal": 4,
+  "totalRawExtracted": 51348,
+  "totalUniqueQuestions": 49729,
+  "exactDuplicatesRemoved": 1619,
+  "pyqCount": 3579,
+  "withExplanationCount": 49681,
+  "withImageCount": 80,
+  "subjects": [
+    {
+      "slug": "history",
+      "name": "History",
+      "quizPages": 59,
+      "notesPages": 59,
+      "uniqueQuestions": 3523,
+      "rawQuestions": 3540,
+      "pyqCount": 0
+    },
+    {
+      "slug": "arts-and-culture",
+      "name": "Arts and Culture",
+      "quizPages": 56,
+      "notesPages": 56,
+      "uniqueQuestions": 3307,
+      "rawQuestions": 3360,
+      "pyqCount": 0
+    },
+    {
+      "slug": "biology",
+      "name": "Biology",
+      "quizPages": 53,
+      "notesPages": 0,
+      "uniqueQuestions": 3178,
+      "rawQuestions": 3180,
+      "pyqCount": 0
+    },
+    {
+      "slug": "polity",
+      "name": "Polity",
+      "quizPages": 52,
+      "notesPages": 50,
+      "uniqueQuestions": 3091,
+      "rawQuestions": 3120,
+      "pyqCount": 60
+    },
+    {
+      "slug": "economy",
+      "name": "Economy",
+      "quizPages": 51,
+      "notesPages": 51,
+      "uniqueQuestions": 3059,
+      "rawQuestions": 3060,
+      "pyqCount": 0
+    },
+    {
+      "slug": "csat",
+      "name": "CSAT",
+      "quizPages": 51,
+      "notesPages": 1,
+      "uniqueQuestions": 3051,
+      "rawQuestions": 3090,
+      "pyqCount": 951
+    },
+    {
+      "slug": "diplomacy",
+      "name": "Diplomacy & IR",
+      "quizPages": 50,
+      "notesPages": 19,
+      "uniqueQuestions": 3000,
+      "rawQuestions": 3000,
+      "pyqCount": 0
+    },
+    {
+      "slug": "ethics",
+      "name": "Ethics (GS4)",
+      "quizPages": 50,
+      "notesPages": 2,
+      "uniqueQuestions": 3000,
+      "rawQuestions": 3000,
+      "pyqCount": 0
+    },
+    {
+      "slug": "governance",
+      "name": "Governance",
+      "quizPages": 50,
+      "notesPages": 49,
+      "uniqueQuestions": 3000,
+      "rawQuestions": 3000,
+      "pyqCount": 0
+    },
+    {
+      "slug": "internal-security",
+      "name": "Internal Security",
+      "quizPages": 50,
+      "notesPages": 49,
+      "uniqueQuestions": 3000,
+      "rawQuestions": 3000,
+      "pyqCount": 0
+    },
+    {
+      "slug": "jurisprudence",
+      "name": "Jurisprudence & Law",
+      "quizPages": 50,
+      "notesPages": 49,
+      "uniqueQuestions": 3000,
+      "rawQuestions": 3000,
+      "pyqCount": 0
+    },
+    {
+      "slug": "technology",
+      "name": "Science & Technology",
+      "quizPages": 50,
+      "notesPages": 6,
+      "uniqueQuestions": 3000,
+      "rawQuestions": 3000,
+      "pyqCount": 0
+    },
+    {
+      "slug": "geography",
+      "name": "Geography",
+      "quizPages": 50,
+      "notesPages": 50,
+      "uniqueQuestions": 2999,
+      "rawQuestions": 3000,
+      "pyqCount": 0
+    },
+    {
+      "slug": "environment",
+      "name": "Environment & Ecology",
+      "quizPages": 50,
+      "notesPages": 50,
+      "uniqueQuestions": 2994,
+      "rawQuestions": 3000,
+      "pyqCount": 0
+    },
+    {
+      "slug": "physics",
+      "name": "Physics",
+      "quizPages": 50,
+      "notesPages": 0,
+      "uniqueQuestions": 2923,
+      "rawQuestions": 3000,
+      "pyqCount": 0
+    },
+    {
+      "slug": "pyq",
+      "name": "Previous Year Questions",
+      "quizPages": 32,
+      "notesPages": 0,
+      "uniqueQuestions": 2568,
+      "rawQuestions": 2943,
+      "pyqCount": 2568
+    },
+    {
+      "slug": "current-affairs",
+      "name": "Current Affairs",
+      "quizPages": 32,
+      "notesPages": 90,
+      "uniqueQuestions": 1036,
+      "rawQuestions": 1035,
+      "pyqCount": 0
+    }
+  ],
+  "formats": [
+    {
+      "format": "statement-based",
+      "label": "Statement-based",
+      "count": 30215
+    },
+    {
+      "format": "single-choice",
+      "label": "Single Choice",
+      "count": 16571
+    },
+    {
+      "format": "passage-comprehension",
+      "label": "Reading Comprehension",
+      "count": 1176
+    },
+    {
+      "format": "pair-based",
+      "label": "Pair-based",
+      "count": 1025
+    },
+    {
+      "format": "numerical-aptitude",
+      "label": "Numerical / CSAT",
+      "count": 622
+    },
+    {
+      "format": "assertion-reason",
+      "label": "Assertion & Reason",
+      "count": 110
+    },
+    {
+      "format": "match-the-following",
+      "label": "Match the following",
+      "count": 10
+    }
+  ],
+  "years": [
+    {
+      "year": 2026,
+      "count": 161
+    },
+    {
+      "year": 2025,
+      "count": 208
+    },
+    {
+      "year": 2024,
+      "count": 236
+    },
+    {
+      "year": 2023,
+      "count": 218
+    },
+    {
+      "year": 2022,
+      "count": 227
+    },
+    {
+      "year": 2021,
+      "count": 220
+    },
+    {
+      "year": 2020,
+      "count": 228
+    },
+    {
+      "year": 2019,
+      "count": 281
+    },
+    {
+      "year": 2018,
+      "count": 222
+    },
+    {
+      "year": 2017,
+      "count": 227
+    },
+    {
+      "year": 2016,
+      "count": 288
+    },
+    {
+      "year": 2015,
+      "count": 212
+    },
+    {
+      "year": 2014,
+      "count": 222
+    },
+    {
+      "year": 2013,
+      "count": 282
+    },
+    {
+      "year": 2012,
+      "count": 238
+    },
+    {
+      "year": 2011,
+      "count": 289
+    }
+  ],
+  "topTags": [
+    {
+      "tag": "statement-based",
+      "count": 30215
+    },
+    {
+      "tag": "gs-paper-3",
+      "count": 18154
+    },
+    {
+      "tag": "single-choice",
+      "count": 16571
+    },
+    {
+      "tag": "gs-paper-2",
+      "count": 12091
+    },
+    {
+      "tag": "gs-paper-1",
+      "count": 9829
+    },
+    {
+      "tag": "pyq",
+      "count": 3579
+    },
+    {
+      "tag": "prelims",
+      "count": 3579
+    },
+    {
+      "tag": "history",
+      "count": 3523
+    },
+    {
+      "tag": "arts-and-culture",
+      "count": 3307
+    },
+    {
+      "tag": "biology",
+      "count": 3210
+    },
+    {
+      "tag": "polity",
+      "count": 3091
+    },
+    {
+      "tag": "economy",
+      "count": 3075
+    },
+    {
+      "tag": "csat",
+      "count": 3051
+    },
+    {
+      "tag": "csat-gs-paper-2",
+      "count": 3051
+    },
+    {
+      "tag": "governance",
+      "count": 3012
+    },
+    {
+      "tag": "diplomacy",
+      "count": 3000
+    },
+    {
+      "tag": "ethics",
+      "count": 3000
+    },
+    {
+      "tag": "gs-paper-4",
+      "count": 3000
+    },
+    {
+      "tag": "internal-security",
+      "count": 3000
+    },
+    {
+      "tag": "jurisprudence",
+      "count": 3000
+    },
+    {
+      "tag": "technology",
+      "count": 3000
+    },
+    {
+      "tag": "geography",
+      "count": 2999
+    },
+    {
+      "tag": "environment",
+      "count": 2994
+    },
+    {
+      "tag": "physics",
+      "count": 2938
+    },
+    {
+      "tag": "gs1",
+      "count": 1629
+    },
+    {
+      "tag": "passage-comprehension",
+      "count": 1176
+    },
+    {
+      "tag": "current-affairs",
+      "count": 1036
+    },
+    {
+      "tag": "pair-based",
+      "count": 1025
+    },
+    {
+      "tag": "gs2",
+      "count": 939
+    },
+    {
+      "tag": "numerical-aptitude",
+      "count": 622
+    },
+    {
+      "tag": "reading-comprehension",
+      "count": 433
+    },
+    {
+      "tag": "quantitative-ability",
+      "count": 331
+    },
+    {
+      "tag": "indian-economy",
+      "count": 291
+    },
+    {
+      "tag": "2011",
+      "count": 289
+    },
+    {
+      "tag": "2016",
+      "count": 288
+    },
+    {
+      "tag": "2013",
+      "count": 282
+    },
+    {
+      "tag": "2019",
+      "count": 281
+    },
+    {
+      "tag": "2012",
+      "count": 238
+    },
+    {
+      "tag": "2024",
+      "count": 236
+    },
+    {
+      "tag": "2020",
+      "count": 228
+    },
+    {
+      "tag": "2017",
+      "count": 227
+    },
+    {
+      "tag": "2022",
+      "count": 227
+    },
+    {
+      "tag": "2014",
+      "count": 222
+    },
+    {
+      "tag": "2018",
+      "count": 222
+    },
+    {
+      "tag": "2021",
+      "count": 220
+    },
+    {
+      "tag": "2023",
+      "count": 218
+    },
+    {
+      "tag": "2015",
+      "count": 212
+    },
+    {
+      "tag": "2025",
+      "count": 208
+    },
+    {
+      "tag": "indian-polity-and-governance",
+      "count": 207
+    },
+    {
+      "tag": "logical-reasoning",
+      "count": 174
+    },
+    {
+      "tag": "science-tech-and-basic-science",
+      "count": 164
+    },
+    {
+      "tag": "2026",
+      "count": 161
+    },
+    {
+      "tag": "ca-2026-07",
+      "count": 155
+    },
+    {
+      "tag": "2026-07",
+      "count": 155
+    },
+    {
+      "tag": "ca-2026-08",
+      "count": 155
+    },
+    {
+      "tag": "2026-08",
+      "count": 155
+    },
+    {
+      "tag": "current-affairs-and-miscellaneous",
+      "count": 151
+    },
+    {
+      "tag": "miscellaneous",
+      "count": 149
+    },
+    {
+      "tag": "ca-2026-06",
+      "count": 145
+    },
+    {
+      "tag": "2026-06",
+      "count": 145
+    }
+  ]
+}

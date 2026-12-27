@@ -1,0 +1,80 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+:root,
+[data-theme="light"] {
+  --bg: #FAFAFA;
+  --surface: #FFFFFF;
+  --surface-muted: #F0F0F0;
+  --ink-primary: #111111;
+  --ink-secondary: #525252;
+  --border-ink: #111111;
+  --border-subtle: #D4D4D4;
+  --splash-blue: #1D4ED8;
+  --splash-blue-tint: #EFF6FF;
+  --splash-green: #15803D;
+  --splash-green-tint: #F0FDF4;
+  --splash-red: #DC2626;
+  --splash-red-tint: #FEF2F2;
+  color-scheme: light;
+}
+
+[data-theme="beige"] {
+  --bg: #F4EDE0;
+  --surface: #FBF7EE;
+  --surface-muted: #E8DEC8;
+  --ink-primary: #1C1915;
+  --ink-secondary: #5C5549;
+  --border-ink: #231F1A;
+  --border-subtle: #C9BEA8;
+  --splash-blue: #1E40AF;
+  --splash-blue-tint: #E4ECFA;
+  --splash-green: #166534;
+  --splash-green-tint: #E4F4E8;
+  --splash-red: #B91C1C;
+  --splash-red-tint: #F9E4E4;
+  color-scheme: light;
+}
+
+[data-theme="dark"] {
+  --bg: #121212;
+  --surface: #1C1C1E;
+  --surface-muted: #26262A;
+  --ink-primary: #F4F4F2;
+  --ink-secondary: #A3A3A3;
+  --border-ink: #E5E5E0;
+  --border-subtle: #3A3A40;
+  --splash-blue: #60A5FA;
+  --splash-blue-tint: #172554;
+  --splash-green: #4ADE80;
+  --splash-green-tint: #143322;
+  --splash-red: #F87171;
+  --splash-red-tint: #3B1515;
+  color-scheme: dark;
+}
+
+html,
+body {
+  background-color: var(--bg);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Hide scrollbars cleanly on horizontal chip rows & palettes */
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}

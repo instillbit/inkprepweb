@@ -1,0 +1,5157 @@
+[
+  {
+    "subjectSlug": "history",
+    "subjectName": "History",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3523,
+    "pyqCount": 0,
+    "topicCount": 59,
+    "topics": [
+      {
+        "topicSlug": "Advent-of-Europeans",
+        "topicName": "Advent of Europeans",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ancient-Literature-and-Scientific-Works",
+        "topicName": "Ancient Literature and Scientific Works",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Anglo-Mysore-and-Anglo-Maratha-Wars",
+        "topicName": "Anglo Mysore and Anglo Maratha Wars",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ashoka-Edicts-Mauryan-Empire",
+        "topicName": "Ashoka Edicts Mauryan Empire",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ashoka-Edicts-Mauryan-Empire-2",
+        "topicName": "Ashoka Edicts Mauryan Empire 2",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "August-Offer-and-Cripps-Mission",
+        "topicName": "August Offer and Cripps Mission",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Bhakti-and-Sufi-Movements",
+        "topicName": "Bhakti and Sufi Movements",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Buddhism-Philosophy-Councils",
+        "topicName": "Buddhism Philosophy Councils",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cabinet-Mission-and-Mountbatten-Plan",
+        "topicName": "Cabinet Mission and Mountbatten Plan",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cave-Architecture-Ajanta-and-Ellora",
+        "topicName": "Cave Architecture Ajanta and Ellora",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Chola-Navy-and-Administration",
+        "topicName": "Chola Navy and Administration",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Civil-and-Tribal-Uprisings",
+        "topicName": "Civil and Tribal Uprisings",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Civil-Disobedience-and-Dandi-March",
+        "topicName": "Civil Disobedience and Dandi March",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Classical-Dances-of-India",
+        "topicName": "Classical Dances of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Constitutional-Acts",
+        "topicName": "Constitutional Acts",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Delhi-Sultanate-Slave-and-Khalji-Dynasties",
+        "topicName": "Delhi Sultanate Slave and Khalji Dynasties",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Early-Activism-of-Gandhi",
+        "topicName": "Early Activism of Gandhi",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Early-Medieval-Regional-Kingdoms",
+        "topicName": "Early Medieval Regional Kingdoms",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Early-Political-Associations",
+        "topicName": "Early Political Associations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Expansion-of-British-Power-Plassey-and-Buxar",
+        "topicName": "Expansion of British Power Plassey and Buxar",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Folk-Theatre-and-Puppetry",
+        "topicName": "Folk Theatre and Puppetry",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Foreign-Travellers-in-India",
+        "topicName": "Foreign Travellers in India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Government-of-India-Act-1935-Modern-History",
+        "topicName": "Government of India Act 1935 Modern History",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Governor-Generals-of-Bengal",
+        "topicName": "Governor Generals of Bengal",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Gupta-Empire-Golden-Age",
+        "topicName": "Gupta Empire Golden Age",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Harshavardhana-and-Regional-Kingdoms",
+        "topicName": "Harshavardhana and Regional Kingdoms",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Home-Rule-League-Movement",
+        "topicName": "Home Rule League Movement",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "INA-and-Subhas-Chandra-Bose",
+        "topicName": "INA and Subhas Chandra Bose",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "INC-The-Extremist-Phase",
+        "topicName": "INC The Extremist Phase",
+        "questionCount": 49,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "INC-The-Moderate-Phase",
+        "topicName": "INC The Moderate Phase",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Indo-Islamic-Architecture",
+        "topicName": "Indo Islamic Architecture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Indus-Valley-Civilization",
+        "topicName": "Indus Valley Civilization",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Jainism-Sects",
+        "topicName": "Jainism Sects",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Labour-and-Trade-Union-Movements",
+        "topicName": "Labour and Trade Union Movements",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Maratha-Confederacy-and-Shivaji",
+        "topicName": "Maratha Confederacy and Shivaji",
+        "questionCount": 54,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Medieval-Administrative-and-Economic-Terms",
+        "topicName": "Medieval Administrative and Economic Terms",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mughal-and-Rajput-Paintings",
+        "topicName": "Mughal and Rajput Paintings",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mughal-Empire",
+        "topicName": "Mughal Empire",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Non-Cooperation-and-Khilafat",
+        "topicName": "Non Cooperation and Khilafat",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Partition-of-Bengal-and-Swadeshi",
+        "topicName": "Partition of Bengal and Swadeshi",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Post-Mauryan-Dynasties",
+        "topicName": "Post Mauryan Dynasties",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Prehistoric-India-and-Megalithic-Culture",
+        "topicName": "Prehistoric India and Megalithic Culture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Press-and-Education-Development-under-British",
+        "topicName": "Press and Education Development under British",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Quit-India-Movement",
+        "topicName": "Quit India Movement",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Revolutionary-Terrorism",
+        "topicName": "Revolutionary Terrorism",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Round-Table-Conferences",
+        "topicName": "Round Table Conferences",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sangam-Period-South-India",
+        "topicName": "Sangam Period South India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Schools-of-Indian-Philosophy",
+        "topicName": "Schools of Indian Philosophy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Simon-Commission-and-Nehru-Report",
+        "topicName": "Simon Commission and Nehru Report",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Socio-Religious-Reforms",
+        "topicName": "Socio Religious Reforms",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Temple-Architecture-Nagara-and-Dravida",
+        "topicName": "Temple Architecture Nagara and Dravida",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "The-British-Land-Revenue-Systems",
+        "topicName": "The British Land Revenue Systems",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "The-Revolt-of-1857",
+        "topicName": "The Revolt of 1857",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Tribal-and-Peasant-Revolts-Pre-1857",
+        "topicName": "Tribal and Peasant Revolts Pre 1857",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Tughlaq-and-Lodi-Dynasties",
+        "topicName": "Tughlaq and Lodi Dynasties",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Vedic-age",
+        "topicName": "Vedic age",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Viceroys-of-India",
+        "topicName": "Viceroys of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Vijayanagara-Empire",
+        "topicName": "Vijayanagara Empire",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Women-in-the-Freedom-Struggle",
+        "topicName": "Women in the Freedom Struggle",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "arts-and-culture",
+    "subjectName": "Arts and Culture",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3307,
+    "pyqCount": 0,
+    "topicCount": 56,
+    "topics": [
+      {
+        "topicSlug": "Ancient-Indian-Numismatics",
+        "topicName": "Ancient Indian Numismatics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ancient-Mural-Paintings",
+        "topicName": "Ancient Mural Paintings",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Bhakti-Movement-Literature",
+        "topicName": "Bhakti Movement Literature",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Buddhist-Canonical-And-Non-canonical-Literature",
+        "topicName": "Buddhist Canonical And Non canonical Literature",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Carnatic-Classical-Music-System",
+        "topicName": "Carnatic Classical Music System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Chola-And-Vijayanagara-Murals",
+        "topicName": "Chola And Vijayanagara Murals",
+        "questionCount": 7,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Classical-Dances-Of-India-Rules-And-Elements",
+        "topicName": "Classical Dances Of India Rules And Elements",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Classical-Languages-Of-India",
+        "topicName": "Classical Languages Of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Classical-Sanskrit-Theatre",
+        "topicName": "Classical Sanskrit Theatre",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Colonial-Architecture",
+        "topicName": "Colonial Architecture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cultural-Institutions-Of-India",
+        "topicName": "Cultural Institutions Of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Deccani-Schools-Of-Painting",
+        "topicName": "Deccani Schools Of Painting",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Dravida-Style-Of-Temple-Architecture",
+        "topicName": "Dravida Style Of Temple Architecture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Early-Rock-cut-Caves",
+        "topicName": "Early Rock cut Caves",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Epics-And-Puranic-Literature",
+        "topicName": "Epics And Puranic Literature",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Folk-And-Tribal-Dances-Of-Northern-And-Western-India",
+        "topicName": "Folk And Tribal Dances Of Northern And Western India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Folk-And-Tribal-Dances-Of-Southern-And-Eastern-India",
+        "topicName": "Folk And Tribal Dances Of Southern And Eastern India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Folk-And-Tribal-Paintings",
+        "topicName": "Folk And Tribal Paintings",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Folk-Music-Traditions-Of-India",
+        "topicName": "Folk Music Traditions Of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Gi-Tags-In-Indian-Crafts-And-Culture",
+        "topicName": "Gi Tags In Indian Crafts And Culture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Harappan-Architecture-And-Town-Planning",
+        "topicName": "Harappan Architecture And Town Planning",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Harappan-Sculptures-And-Artifacts",
+        "topicName": "Harappan Sculptures And Artifacts",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Heterodox-Philosophical-Schools",
+        "topicName": "Heterodox Philosophical Schools",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Hinayana-Vs-Mahayana-Buddhist-Caves",
+        "topicName": "Hinayana Vs Mahayana Buddhist Caves",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Hindustani-Classical-Music-Styles",
+        "topicName": "Hindustani Classical Music Styles",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Indo-islamic-Architecture-Delhi-Sultanate",
+        "topicName": "Indo islamic Architecture Delhi Sultanate",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Jain-Canonical-Literature",
+        "topicName": "Jain Canonical Literature",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Major-Gharanas-Of-Hindustani-Music",
+        "topicName": "Major Gharanas Of Hindustani Music",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Medieval-Indian-Coinage",
+        "topicName": "Medieval Indian Coinage",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Modern-Indian-Painting-Movements",
+        "topicName": "Modern Indian Painting Movements",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mughal-Architecture",
+        "topicName": "Mughal Architecture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mughal-School-Of-Miniature-Painting",
+        "topicName": "Mughal School Of Miniature Painting",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Musical-Instruments-Of-India",
+        "topicName": "Musical Instruments Of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Nagara-Style-Of-Temple-Architecture",
+        "topicName": "Nagara Style Of Temple Architecture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Pahari-Schools-Of-Painting",
+        "topicName": "Pahari Schools Of Painting",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Pala-And-Western-Indian-Miniature-Manuscripts",
+        "topicName": "Pala And Western Indian Miniature Manuscripts",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Post-independence-Modern-Indian-Architecture",
+        "topicName": "Post independence Modern Indian Architecture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Prehistoric-Rock-Paintings",
+        "topicName": "Prehistoric Rock Paintings",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Rajasthani-Schools-Of-Painting",
+        "topicName": "Rajasthani Schools Of Painting",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Regional-Architectural-Styles",
+        "topicName": "Regional Architectural Styles",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Rock-cut-Temple-Architecture",
+        "topicName": "Rock cut Temple Architecture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sangam-Literature-And-Ancient-Tamil-Epics",
+        "topicName": "Sangam Literature And Ancient Tamil Epics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Six-Schools-Of-Orthodox-Indian-Philosophy",
+        "topicName": "Six Schools Of Orthodox Indian Philosophy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Stupa-Architecture-Evolution",
+        "topicName": "Stupa Architecture Evolution",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sufi-Literature-And-Silsilas-In-India",
+        "topicName": "Sufi Literature And Silsilas In India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "The-8-Classical-Dances",
+        "topicName": "The 8 Classical Dances",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Traditional-Folk-Theatre-Of-North-And-West-India",
+        "topicName": "Traditional Folk Theatre Of North And West India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Traditional-Handlooms-Textiles-And-Embroidery",
+        "topicName": "Traditional Handlooms Textiles And Embroidery",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Traditional-Martial-Arts-Of-India",
+        "topicName": "Traditional Martial Arts Of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Traditional-Metal-Crafts-Pottery-And-Glazes",
+        "topicName": "Traditional Metal Crafts Pottery And Glazes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Traditional-Sports-And-Festivals",
+        "topicName": "Traditional Sports And Festivals",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Unesco-Intangible-Cultural-Heritage-Of-India",
+        "topicName": "Unesco Intangible Cultural Heritage Of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Unesco-World-Heritage-Sites-In-India",
+        "topicName": "Unesco World Heritage Sites In India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Vedic-Literature",
+        "topicName": "Vedic Literature",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Vedic-Music-And-Classical-Musical-Treatises",
+        "topicName": "Vedic Music And Classical Musical Treatises",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Vesara-And-Hoysala-Temple-Styles",
+        "topicName": "Vesara And Hoysala Temple Styles",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "biology",
+    "subjectName": "Biology",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3178,
+    "pyqCount": 0,
+    "topicCount": 53,
+    "topics": [
+      {
+        "topicSlug": "Anatomy-of-Flowering-Plants",
+        "topicName": "Anatomy of Flowering Plants",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Animal-Kingdom",
+        "topicName": "Animal Kingdom",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biodiversity",
+        "topicName": "Biodiversity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biological-Classification",
+        "topicName": "Biological Classification",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biomolecules",
+        "topicName": "Biomolecules",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biotechnology-Applications",
+        "topicName": "Biotechnology Applications",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biotechnology-Principles",
+        "topicName": "Biotechnology Principles",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cancer-and-HIV",
+        "topicName": "Cancer and HIV",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cell-Cycle-and-Cell-Division",
+        "topicName": "Cell Cycle and Cell Division",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cell-Organelles",
+        "topicName": "Cell Organelles",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Circulatory-System",
+        "topicName": "Circulatory System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Conservation-Biology",
+        "topicName": "Conservation Biology",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "DNA-Fingerprinting",
+        "topicName": "DNA Fingerprinting",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ecological-Pyramids",
+        "topicName": "Ecological Pyramids",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ecological-Succession",
+        "topicName": "Ecological Succession",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ecosystem-Structure",
+        "topicName": "Ecosystem Structure",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Endocrine-System",
+        "topicName": "Endocrine System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Environmental-Issues-Air",
+        "topicName": "Environmental Issues Air",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Environmental-Issues-Water",
+        "topicName": "Environmental Issues Water",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Evolution",
+        "topicName": "Evolution",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Excretion",
+        "topicName": "Excretion",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Genetics",
+        "topicName": "Genetics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Genomic-Diversity",
+        "topicName": "Genomic Diversity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Global-Climate-Change",
+        "topicName": "Global Climate Change",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Ear",
+        "topicName": "Human Ear",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Evolution",
+        "topicName": "Human Evolution",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Health-and-Disease",
+        "topicName": "Human Health and Disease",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Heart",
+        "topicName": "Human Heart",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Nutrition",
+        "topicName": "Human Nutrition",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Reproduction",
+        "topicName": "Human Reproduction",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Immunology-and-Vaccines",
+        "topicName": "Immunology and Vaccines",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Microbes-in-Human-Welfare",
+        "topicName": "Microbes in Human Welfare",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Microbes-in-Industrial-Products",
+        "topicName": "Microbes in Industrial Products",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mineral-Nutrition",
+        "topicName": "Mineral Nutrition",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Molecular-Basis-of-Inheritance",
+        "topicName": "Molecular Basis of Inheritance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Morphology-of-Flowering-Plants",
+        "topicName": "Morphology of Flowering Plants",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Muscular-System",
+        "topicName": "Muscular System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Nervous-System",
+        "topicName": "Nervous System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Organisms-and-Populations",
+        "topicName": "Organisms and Populations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Photosynthesis",
+        "topicName": "Photosynthesis",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Plant-Growth",
+        "topicName": "Plant Growth",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Plant-Hormones",
+        "topicName": "Plant Hormones",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Plant-Kingdom",
+        "topicName": "Plant Kingdom",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Reproductive-Health",
+        "topicName": "Reproductive Health",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Respiration",
+        "topicName": "Respiration",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Respiratory-System",
+        "topicName": "Respiratory System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sensory-Organs-Eye",
+        "topicName": "Sensory Organs Eye",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sewage-Treatment",
+        "topicName": "Sewage Treatment",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sexual-Reproduction-in-Plants",
+        "topicName": "Sexual Reproduction in Plants",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Skeletal-System",
+        "topicName": "Skeletal System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Tissue-Systems",
+        "topicName": "Tissue Systems",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Transport-in-Plants",
+        "topicName": "Transport in Plants",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Waste-Management",
+        "topicName": "Waste Management",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "polity",
+    "subjectName": "Polity",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3091,
+    "pyqCount": 60,
+    "topicCount": 52,
+    "topics": [
+      {
+        "topicSlug": "Anti-Defection-Law",
+        "topicName": "Anti Defection Law",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Appointment-and-Removal-of-Judges",
+        "topicName": "Appointment and Removal of Judges",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Basic-Structure-Doctrine",
+        "topicName": "Basic Structure Doctrine",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Centre-State-Relations",
+        "topicName": "Centre State Relations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Chief-Minister",
+        "topicName": "Chief Minister",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Citizenship",
+        "topicName": "Citizenship",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Constitutional-Amendments",
+        "topicName": "Constitutional Amendments",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Constitutional-Bodies",
+        "topicName": "Constitutional Bodies",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Constitutional-Landmark-Cases",
+        "topicName": "Constitutional Landmark Cases",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cultural-Educational-Rights",
+        "topicName": "Cultural Educational Rights",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Directive-Principles-of-State-Policy",
+        "topicName": "Directive Principles of State Policy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Elections-and-Electoral-Reforms",
+        "topicName": "Elections and Electoral Reforms",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Emergency-Provisions",
+        "topicName": "Emergency Provisions",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Federalism",
+        "topicName": "Federalism",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Finance-Commission-and-Planning-bodies",
+        "topicName": "Finance Commission and Planning bodies",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Fundamental-Duties",
+        "topicName": "Fundamental Duties",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Fundamental-Rights",
+        "topicName": "Fundamental Rights",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Governor",
+        "topicName": "Governor",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "High-Court",
+        "topicName": "High Court",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Historical-Background",
+        "topicName": "Historical Background",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Inter-State-Relations",
+        "topicName": "Inter State Relations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Judicial-Review",
+        "topicName": "Judicial Review",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Judiciary",
+        "topicName": "Judiciary",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Legislative-Procedures",
+        "topicName": "Legislative Procedures",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Local-Government",
+        "topicName": "Local Government",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Making-of-the-Constitution",
+        "topicName": "Making of the Constitution",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Non-Constitutional-Bodies",
+        "topicName": "Non Constitutional Bodies",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Official-Languages",
+        "topicName": "Official Languages",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "One-Nation-One-Election",
+        "topicName": "One Nation One Election",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ordinance",
+        "topicName": "Ordinance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Parliament",
+        "topicName": "Parliament",
+        "questionCount": 31,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Parliamentary-Committees",
+        "topicName": "Parliamentary Committees",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Parliamentary-privileges",
+        "topicName": "Parliamentary privileges",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Polity-General",
+        "topicName": "Polity General",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Preamble",
+        "topicName": "Preamble",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "President-and-Vice-President",
+        "topicName": "President and Vice President",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Pressure-Groups-and-NGO",
+        "topicName": "Pressure Groups and NGO",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Previous-year-UPSC-Questions",
+        "topicName": "Previous year UPSC Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "Prime-Minister",
+        "topicName": "Prime Minister",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Public-Interest-Litigation",
+        "topicName": "Public Interest Litigation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Regulatory-and-Quasi-Judicial-Bodies",
+        "topicName": "Regulatory and Quasi Judicial Bodies",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Scheduled-and-Tribal-Areas",
+        "topicName": "Scheduled and Tribal Areas",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Schedules-of-the-Constitution",
+        "topicName": "Schedules of the Constitution",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Special-Provisions-For-Certain-Classes",
+        "topicName": "Special Provisions For Certain Classes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Special-Provisions-for-States",
+        "topicName": "Special Provisions for States",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "State-Government",
+        "topicName": "State Government",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "State-Legislature",
+        "topicName": "State Legislature",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Tribunals",
+        "topicName": "Tribunals",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Union-and-its-Territory",
+        "topicName": "Union and its Territory",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Union-Government",
+        "topicName": "Union Government",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Union-Public-Service-Commission",
+        "topicName": "Union Public Service Commission",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Writs",
+        "topicName": "Writs",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "economy",
+    "subjectName": "Economy",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3059,
+    "pyqCount": 0,
+    "topicCount": 51,
+    "topics": [
+      {
+        "topicSlug": "Agriculture-MSP-and-Subsidies",
+        "topicName": "Agriculture MSP and Subsidies",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Balance-of-Payments",
+        "topicName": "Balance of Payments",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Banking-Structure",
+        "topicName": "Banking Structure",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Capital-Market-and-SEBI",
+        "topicName": "Capital Market and SEBI",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Circular-Economy-Concepts",
+        "topicName": "Circular Economy Concepts",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Demographic-Dividend-Challenges",
+        "topicName": "Demographic Dividend Challenges",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Digital-Economy-and-UPI",
+        "topicName": "Digital Economy and UPI",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Disinvestment-Policy",
+        "topicName": "Disinvestment Policy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Economic-Growth-vs-Development",
+        "topicName": "Economic Growth vs Development",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Energy-Sector",
+        "topicName": "Energy Sector",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Exchange-Rate-Systems",
+        "topicName": "Exchange Rate Systems",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "External-Debt-of-India",
+        "topicName": "External Debt of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "FDI-vs-FPI",
+        "topicName": "FDI vs FPI",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Finance-Commission",
+        "topicName": "Finance Commission",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Financial-Inclusion-and-PMJDY",
+        "topicName": "Financial Inclusion and PMJDY",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Fiscal-Policy-and-Deficit-Types",
+        "topicName": "Fiscal Policy and Deficit Types",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Five-Year-Plans",
+        "topicName": "Five Year Plans",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Food-Processing-Industry",
+        "topicName": "Food Processing Industry",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Foreign-Exchange-Reserves",
+        "topicName": "Foreign Exchange Reserves",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Development-Index",
+        "topicName": "Human Development Index",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Indian-Economic-Indices",
+        "topicName": "Indian Economic Indices",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Industrial-Policy-Reforms-1991",
+        "topicName": "Industrial Policy Reforms 1991",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Inflation-Types-and-Causes",
+        "topicName": "Inflation Types and Causes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Infrastructure-Bharatmala-and-Sagarmala",
+        "topicName": "Infrastructure Bharatmala and Sagarmala",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Infrastructure-Energy-Transport-and-Logistics",
+        "topicName": "Infrastructure Energy Transport and Logistics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Intellectual-Property-Rights",
+        "topicName": "Intellectual Property Rights",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Land-Reforms-in-India",
+        "topicName": "Land Reforms in India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Logistics-and-Supply-Chain",
+        "topicName": "Logistics and Supply Chain",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Monetary-Policy-Committee",
+        "topicName": "Monetary Policy Committee",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Money-Market-Instruments",
+        "topicName": "Money Market Instruments",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "MSME-Sector-Definition-and-Importance",
+        "topicName": "MSME Sector Definition and Importance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Income-Accounting",
+        "topicName": "National Income Accounting",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Nominal-vs-Real-GDP",
+        "topicName": "Nominal vs Real GDP",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Non-Performing-Assets-NPA-and-IBC",
+        "topicName": "Non Performing Assets NPA and IBC",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Poverty-Estimation-Committees",
+        "topicName": "Poverty Estimation Committees",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Public-Distribution-System",
+        "topicName": "Public Distribution System",
+        "questionCount": 59,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "RBI-Functions-and-Quantitative-Tools",
+        "topicName": "RBI Functions and Quantitative Tools",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "RBI-Qualitative-Credit-Control",
+        "topicName": "RBI Qualitative Credit Control",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Services-Sector-Growth",
+        "topicName": "Services Sector Growth",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "SHGs-and-Microfinance",
+        "topicName": "SHGs and Microfinance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Skill-Development-Schemes",
+        "topicName": "Skill Development Schemes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Social-Security-Schemes",
+        "topicName": "Social Security Schemes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Special-Economic-Zones",
+        "topicName": "Special Economic Zones",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Startup-Ecosystem-and-PLI-Scheme",
+        "topicName": "Startup Ecosystem and PLI Scheme",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Stock-Exchanges",
+        "topicName": "Stock Exchanges",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sustainable-Development-Goals",
+        "topicName": "Sustainable Development Goals",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Taxation-Direct-vs-Indirect",
+        "topicName": "Taxation Direct vs Indirect",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Unemployment-in-India",
+        "topicName": "Unemployment in India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Union-Budget-Components",
+        "topicName": "Union Budget Components",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "World-Bank-and-IMF",
+        "topicName": "World Bank and IMF",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "WTO-and-International-Trade",
+        "topicName": "WTO and International Trade",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "csat",
+    "subjectName": "CSAT",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3051,
+    "pyqCount": 951,
+    "topicCount": 51,
+    "topics": [
+      {
+        "topicSlug": "2011-CSAT-Questions",
+        "topicName": "2011 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2012-CSAT-Questions",
+        "topicName": "2012 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2013-CSAT-Questions",
+        "topicName": "2013 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2014-CSAT-Questions",
+        "topicName": "2014 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2015-CSAT-Questions",
+        "topicName": "2015 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2016-CSAT-Questions",
+        "topicName": "2016 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2017-CSAT-Questions",
+        "topicName": "2017 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2018-CSAT-Questions",
+        "topicName": "2018 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2019-CSAT-Questions",
+        "topicName": "2019 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2020-CSAT-Questions",
+        "topicName": "2020 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2021-CSAT-Questions",
+        "topicName": "2021 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2022-CSAT-Questions",
+        "topicName": "2022 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2023-CSAT-Questions",
+        "topicName": "2023 CSAT Questions",
+        "questionCount": 51,
+        "pyqCount": 51
+      },
+      {
+        "topicSlug": "2024-CSAT-Questions",
+        "topicName": "2024 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2025-CSAT-Questions",
+        "topicName": "2025 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2026-CSAT-Questions",
+        "topicName": "2026 CSAT Questions",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "Averages-and-Mixtures",
+        "topicName": "Averages and Mixtures",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Blood-Relations",
+        "topicName": "Blood Relations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Boats-Streams-and-Circular-Races",
+        "topicName": "Boats Streams and Circular Races",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Calendars-Leap-Years-and-Odd-Days",
+        "topicName": "Calendars Leap Years and Odd Days",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Clocks",
+        "topicName": "Clocks",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Coding-Decoding-and-Alphanumeric-Series",
+        "topicName": "Coding Decoding and Alphanumeric Series",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Complex-Puzzles",
+        "topicName": "Complex Puzzles",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Critical-Reasoning-Assumptions-Course-of-Action",
+        "topicName": "Critical Reasoning Assumptions Course of Action",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Critical-Reasoning-Conclusions-Arguments",
+        "topicName": "Critical Reasoning Conclusions Arguments",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Dice-Cubes-and-Painted-Faces",
+        "topicName": "Dice Cubes and Painted Faces",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Direction-and-Distance-Sense",
+        "topicName": "Direction and Distance Sense",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Divisibility-Rules-and-Remainder-Theorem",
+        "topicName": "Divisibility Rules and Remainder Theorem",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "HCF-and-LCM-Applications",
+        "topicName": "HCF and LCM Applications",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Linear-and-Quadratic-Equations",
+        "topicName": "Linear and Quadratic Equations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Percentages-and-Successive-Changes",
+        "topicName": "Percentages and Successive Changes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Permutations-and-Combinations",
+        "topicName": "Permutations and Combinations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Pipes-and-Cisterns",
+        "topicName": "Pipes and Cisterns",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Probability",
+        "topicName": "Probability",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Profit-Loss-and-Discounts",
+        "topicName": "Profit Loss and Discounts",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Properties-of-Numbers",
+        "topicName": "Properties of Numbers",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ranking-Ordering-and-Comparisons",
+        "topicName": "Ranking Ordering and Comparisons",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ratio-Proportion-and-Partnership",
+        "topicName": "Ratio Proportion and Partnership",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Reading-Comprehension-Assumptions-and-Implications",
+        "topicName": "Reading Comprehension Assumptions and Implications",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Reading-Comprehension-Central-Theme",
+        "topicName": "Reading Comprehension Central Theme",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Reading-Comprehension-Critical-and-Rational-Inference",
+        "topicName": "Reading Comprehension Critical and Rational Inference",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Reading-Comprehension-Logical-Corollary",
+        "topicName": "Reading Comprehension Logical Corollary",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Reading-Comprehension-Long-Passages-Multi-Question",
+        "topicName": "Reading Comprehension Long Passages Multi Question",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Reading-Comprehension-Short-Passages-Single-Question",
+        "topicName": "Reading Comprehension Short Passages Single Question",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Relative-Speed",
+        "topicName": "Relative Speed",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Seating-Arrangements",
+        "topicName": "Seating Arrangements",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sequences-and-Series",
+        "topicName": "Sequences and Series",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Simple-and-Compound-Interest",
+        "topicName": "Simple and Compound Interest",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Time-and-Work",
+        "topicName": "Time and Work",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Time-Speed-and-Distance",
+        "topicName": "Time Speed and Distance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Unit-Digits-and-Factorials",
+        "topicName": "Unit Digits and Factorials",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "diplomacy",
+    "subjectName": "Diplomacy & IR",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3000,
+    "pyqCount": 0,
+    "topicCount": 50,
+    "topics": [
+      {
+        "topicSlug": "Act-East-Policy",
+        "topicName": "Act East Policy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Arctic-Council",
+        "topicName": "Arctic Council",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "ASEAN-and-RCEP",
+        "topicName": "ASEAN and RCEP",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Blue-Economy-and-Deep-Sea-Mining",
+        "topicName": "Blue Economy and Deep Sea Mining",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "BRICS",
+        "topicName": "BRICS",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Commonwealth-of-Nations",
+        "topicName": "Commonwealth of Nations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Connect-Central-Asia",
+        "topicName": "Connect Central Asia",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cross-Border-Terrorism",
+        "topicName": "Cross Border Terrorism",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Financial-Action-Task-Force",
+        "topicName": "Financial Action Task Force",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "G20-Presidency",
+        "topicName": "G20 Presidency",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Global-Supply-Chain-Resilience-Initiative",
+        "topicName": "Global Supply Chain Resilience Initiative",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Group-of-Seven-G7",
+        "topicName": "Group of Seven G7",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Gujral-Doctrine-and-Panchsheel",
+        "topicName": "Gujral Doctrine and Panchsheel",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Rights-Council",
+        "topicName": "Human Rights Council",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "ICJ-and-ICC",
+        "topicName": "ICJ and ICC",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-Afghanistan-relations",
+        "topicName": "India Afghanistan relations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-Africa-Development-Partnership",
+        "topicName": "India Africa Development Partnership",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-and-the-European-Union",
+        "topicName": "India and the European Union",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-Bangladesh-LBA",
+        "topicName": "India Bangladesh LBA",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-China-Disputes",
+        "topicName": "India China Disputes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-France-Strategic-Partnership",
+        "topicName": "India France Strategic Partnership",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-Israel-Strategic-Partnership",
+        "topicName": "India Israel Strategic Partnership",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-Japan-Indo-Pacific-Strategy",
+        "topicName": "India Japan Indo Pacific Strategy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-Nepal-Treaty",
+        "topicName": "India Nepal Treaty",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-Russia-Strategic-Partnerships",
+        "topicName": "India Russia Strategic Partnerships",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-Sri-Lanka-relations",
+        "topicName": "India Sri Lanka relations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-USA-Strategic-Partnerships",
+        "topicName": "India USA Strategic Partnerships",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "India-West-Asia",
+        "topicName": "India West Asia",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "International-Solar-Alliance",
+        "topicName": "International Solar Alliance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "INTERPOL",
+        "topicName": "INTERPOL",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Kashmir-and-Indus-Water-Treaty",
+        "topicName": "Kashmir and Indus Water Treaty",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Maritime-Security",
+        "topicName": "Maritime Security",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Neighborhood-First-Policy",
+        "topicName": "Neighborhood First Policy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "North-Atlantic-Treaty-Organization",
+        "topicName": "North Atlantic Treaty Organization",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Nuclear-Doctrine-of-India",
+        "topicName": "Nuclear Doctrine of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Nuclear-Non-Proliferation-Treaty-and-NSG",
+        "topicName": "Nuclear Non Proliferation Treaty and NSG",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "OPEC-plus-and-Global-Oil-Price-Volatility",
+        "topicName": "OPEC plus and Global Oil Price Volatility",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "QUAD-Security-Vs-Humanitarian-Cooperation",
+        "topicName": "QUAD Security Vs Humanitarian Cooperation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "SAARC-Challenges-to-Regional-Integration",
+        "topicName": "SAARC Challenges to Regional Integration",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "SAARC-to-BIMSTEC",
+        "topicName": "SAARC to BIMSTEC",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Shanghai-Cooperation-Organization",
+        "topicName": "Shanghai Cooperation Organization",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Soft-Power-Diplomacy",
+        "topicName": "Soft Power Diplomacy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "String-of-Pearls-Vs-Necklace-of-Diamonds",
+        "topicName": "String of Pearls Vs Necklace of Diamonds",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "UNCLOS",
+        "topicName": "UNCLOS",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "United-Nations-Security-Council",
+        "topicName": "United Nations Security Council",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "West-Asian-Quad",
+        "topicName": "West Asian Quad",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "World-Bank-and-IMF",
+        "topicName": "World Bank and IMF",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "World-Health-Organization",
+        "topicName": "World Health Organization",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "World-Heritage-Sites-and-Cultural-Diplomacy",
+        "topicName": "World Heritage Sites and Cultural Diplomacy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "WTO-Doha-Round-and-Amber-Box",
+        "topicName": "WTO Doha Round and Amber Box",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "ethics",
+    "subjectName": "Ethics (GS4)",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3000,
+    "pyqCount": 0,
+    "topicCount": 50,
+    "topics": [
+      {
+        "topicSlug": "Accountability-And-Ethical-Governance-Mechanisms",
+        "topicName": "Accountability And Ethical Governance Mechanisms",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Aptitude-And-Foundational-Values-For-Civil-Service",
+        "topicName": "Aptitude And Foundational Values For Civil Service",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Attitude-Structure-Function-And-Its-Influence-On-Behavior",
+        "topicName": "Attitude Structure Function And Its Influence On Behavior",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Case-Studies-On-Ethical-Dilemmas-In-Public-Delivery-Systems",
+        "topicName": "Case Studies On Ethical Dilemmas In Public Delivery Systems",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Challenges-Of-Corruption-And-Institutional-Anti-Corruption-Measures",
+        "topicName": "Challenges Of Corruption And Institutional Anti Corruption Measures",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Citizen-Charters-And-Institutional-Work-Culture",
+        "topicName": "Citizen Charters And Institutional Work Culture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Codes-Of-Conduct-For-Civil-Servants",
+        "topicName": "Codes Of Conduct For Civil Servants",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Codes-Of-Ethics-For-Public-Officials",
+        "topicName": "Codes Of Ethics For Public Officials",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Compassion-Fatigue-In-Public-Administration",
+        "topicName": "Compassion Fatigue In Public Administration",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Concept-Of-Public-Service-And-Philosophical-Basis-Of-Governance",
+        "topicName": "Concept Of Public Service And Philosophical Basis Of Governance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Contributions-Of-Global-Philosophers-And-Thinkers",
+        "topicName": "Contributions Of Global Philosophers And Thinkers",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Contributions-Of-Moral-Thinkers-And-Philosophers-From-India",
+        "topicName": "Contributions Of Moral Thinkers And Philosophers From India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Corporate-Governance-And-Ethical-Management",
+        "topicName": "Corporate Governance And Ethical Management",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Corruption-Perception-Index-And-Global-Standards-Of-Integrity",
+        "topicName": "Corruption Perception Index And Global Standards Of Integrity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Crisis-Management-Ethics-And-Decision-Making-Under-Pressure",
+        "topicName": "Crisis Management Ethics And Decision Making Under Pressure",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Data-Privacy-And-Surveillance-Capitalism-Dilemmas",
+        "topicName": "Data Privacy And Surveillance Capitalism Dilemmas",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Dedication-To-Public-Service-And-Empathy-Toward-Vulnerable-Sections",
+        "topicName": "Dedication To Public Service And Empathy Toward Vulnerable Sections",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Discretionary-Powers-And-Ethical-Safeguards-For-Bureaucrats",
+        "topicName": "Discretionary Powers And Ethical Safeguards For Bureaucrats",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Discrimination-And-Prejudice-In-Workplace-Culture",
+        "topicName": "Discrimination And Prejudice In Workplace Culture",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Emotional-Intelligence-Concepts-And-Utilities-In-Administration",
+        "topicName": "Emotional Intelligence Concepts And Utilities In Administration",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Environmental-Ethics-And-Anthropocentrism-Versus-Ecocentrism",
+        "topicName": "Environmental Ethics And Anthropocentrism Versus Ecocentrism",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Essence-Determinants-And-Consequences-Of-Ethics",
+        "topicName": "Essence Determinants And Consequences Of Ethics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ethical-Dilemmas-In-Conflict-Of-Interest-Situations",
+        "topicName": "Ethical Dilemmas In Conflict Of Interest Situations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ethical-Dimensions-Of-Bioethics-And-Gene-Editing",
+        "topicName": "Ethical Dimensions Of Bioethics And Gene Editing",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ethical-Issues-In-International-Relations-And-Funding",
+        "topicName": "Ethical Issues In International Relations And Funding",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ethical-Leadership-And-Leading-By-Example-In-Governance",
+        "topicName": "Ethical Leadership And Leading By Example In Governance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ethics-In-Private-And-Public-Relationships",
+        "topicName": "Ethics In Private And Public Relationships",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ethics-Of-Artificial-Intelligence-And-Algorithmic-Bias",
+        "topicName": "Ethics Of Artificial Intelligence And Algorithmic Bias",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Gender-Equality-And-Feminist-Ethics-In-Administration",
+        "topicName": "Gender Equality And Feminist Ethics In Administration",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Rights-Versus-National-Security-Ethical-Dilemmas",
+        "topicName": "Human Rights Versus National Security Ethical Dilemmas",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Values-And-Lessons-From-Great-Leaders",
+        "topicName": "Human Values And Lessons From Great Leaders",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Information-Sharing-And-Transparency-In-Government",
+        "topicName": "Information Sharing And Transparency In Government",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Integrity-And-Impartiality-In-Public-Service",
+        "topicName": "Integrity And Impartiality In Public Service",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Laws-Rules-Regulations-And-Conscience-As-Sources-Of-Ethical-Guidance",
+        "topicName": "Laws Rules Regulations And Conscience As Sources Of Ethical Guidance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Media-Ethics-Fake-News-And-Paid-News-Challenges",
+        "topicName": "Media Ethics Fake News And Paid News Challenges",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Moral-And-Political-Attitudes-Of-Public-Servants",
+        "topicName": "Moral And Political Attitudes Of Public Servants",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Objectivity-And-Non-Partisanship-In-Governance",
+        "topicName": "Objectivity And Non Partisanship In Governance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Probity-In-Governance-And-Administrative-Integrity",
+        "topicName": "Probity In Governance And Administrative Integrity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Professional-Ethics-For-Technocrats-And-Medical-Practitioners",
+        "topicName": "Professional Ethics For Technocrats And Medical Practitioners",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Public-Accountability-And-Social-Audit-Ethics",
+        "topicName": "Public Accountability And Social Audit Ethics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Public-Service-Values-And-Dilemmas-In-Government-Institutions",
+        "topicName": "Public Service Values And Dilemmas In Government Institutions",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Quality-Of-Service-Delivery-As-An-Ethical-Mandate",
+        "topicName": "Quality Of Service Delivery As An Ethical Mandate",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Right-To-Information-And-Ethical-Implementation-Gaps",
+        "topicName": "Right To Information And Ethical Implementation Gaps",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Role-Of-Family-And-Educational-Institutions-In-Inculcating-Values",
+        "topicName": "Role Of Family And Educational Institutions In Inculcating Values",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Social-Influence-And-Persuasion-Techniques-In-Public-Campaigns",
+        "topicName": "Social Influence And Persuasion Techniques In Public Campaigns",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Social-Justice-And-Rawlian-Theory-Of-Justice-Applications",
+        "topicName": "Social Justice And Rawlian Theory Of Justice Applications",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Utilitarianism-Versus-Deontological-Frameworks-In-Policy-Making",
+        "topicName": "Utilitarianism Versus Deontological Frameworks In Policy Making",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Utilization-Of-Public-Funds-And-Financial-Propriety",
+        "topicName": "Utilization Of Public Funds And Financial Propriety",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Virtue-Ethics-And-Its-Relevance-To-Modern-Bureaucracy",
+        "topicName": "Virtue Ethics And Its Relevance To Modern Bureaucracy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Whistleblowing-And-Organizational-Protection-Frameworks",
+        "topicName": "Whistleblowing And Organizational Protection Frameworks",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "governance",
+    "subjectName": "Governance",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3000,
+    "pyqCount": 0,
+    "topicCount": 50,
+    "topics": [
+      {
+        "topicSlug": "Administrative-Reforms-Commissions",
+        "topicName": "Administrative Reforms Commissions",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "AI-And-Big-Data-In-Public-Administration",
+        "topicName": "AI And Big Data In Public Administration",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ayushman-Bharat-Pm-jay",
+        "topicName": "Ayushman Bharat Pm jay",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Central-Vigilance-Commission-And-CBI",
+        "topicName": "Central Vigilance Commission And CBI",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Citizens-Charters-Formulation-And-Implementation",
+        "topicName": "Citizens Charters Formulation And Implementation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cooperatives-And-The-97th-Amendment",
+        "topicName": "Cooperatives And The 97th Amendment",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Corporate-Social-Responsibility-Csr-Mandates",
+        "topicName": "Corporate Social Responsibility Csr Mandates",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "De-notified-Nomadic-And-Semi-nomadic-Tribes",
+        "topicName": "De notified Nomadic And Semi nomadic Tribes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Digital-Public-Infrastructure",
+        "topicName": "Digital Public Infrastructure",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Direct-Benefit-Transfer-DBT-and-JAM-Trinity",
+        "topicName": "Direct Benefit Transfer DBT and JAM Trinity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Evolution-And-Role-Of-Civil-Services",
+        "topicName": "Evolution And Role Of Civil Services",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Food-Security-And-NFSA-2013",
+        "topicName": "Food Security And NFSA 2013",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Gender-Budgeting-Frameworks",
+        "topicName": "Gender Budgeting Frameworks",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Government-E-marketplace-GEM-Portal",
+        "topicName": "Government E marketplace GEM Portal",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Grievance-Redressal-Platforms-And-Cpgrams",
+        "topicName": "Grievance Redressal Platforms And Cpgrams",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Lateral-Entry-In-Civil-Services",
+        "topicName": "Lateral Entry In Civil Services",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Lokpal-And-Lokayuktas",
+        "topicName": "Lokpal And Lokayuktas",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Malnutrition-And-Poshan-Abhiyaan",
+        "topicName": "Malnutrition And Poshan Abhiyaan",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Micro-Finance-Institutions",
+        "topicName": "Micro Finance Institutions",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mission-Karmayogi",
+        "topicName": "Mission Karmayogi",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Commission-For-Backward-Caste",
+        "topicName": "National Commission For Backward Caste",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Commission-For-SC",
+        "topicName": "National Commission For SC",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Commission-For-ST",
+        "topicName": "National Commission For ST",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Commission-For-Women-NCW",
+        "topicName": "National Commission For Women NCW",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-E-governance-Plan-Negp",
+        "topicName": "National E governance Plan Negp",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Education-Policy-Nep-Governance",
+        "topicName": "National Education Policy Nep Governance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Health-Mission-NHM",
+        "topicName": "National Health Mission NHM",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Human-Rights-Commission-NHRC",
+        "topicName": "National Human Rights Commission NHRC",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "NCPCR-And-Child-Rights-Protection",
+        "topicName": "NCPCR And Child Rights Protection",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Participation-of-People-in-Budgeting",
+        "topicName": "Participation of People in Budgeting",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Particularly-Vulnerable-Tribal-Groups",
+        "topicName": "Particularly Vulnerable Tribal Groups",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Police-Reforms-And-Prakash-Singh-Guidelines",
+        "topicName": "Police Reforms And Prakash Singh Guidelines",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Poverty-Estimation-Methodologies",
+        "topicName": "Poverty Estimation Methodologies",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Right-To-Education-Rte-Act",
+        "topicName": "Right To Education Rte Act",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Right-To-Information-RTI-Act-2005",
+        "topicName": "Right To Information RTI Act 2005",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Rights-Of-Persons-With-Disabilities-Act-2016",
+        "topicName": "Rights Of Persons With Disabilities Act 2016",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Role-Of-Non-governmental-Organizations-NGO",
+        "topicName": "Role Of Non governmental Organizations NGO",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Samagra-Shiksha-Abhiyan",
+        "topicName": "Samagra Shiksha Abhiyan",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Self-Help-Groups-SHG-And-NRLM",
+        "topicName": "Self Help Groups SHG And NRLM",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Senior-Citizens-Welfare-And-Maintenance-Act",
+        "topicName": "Senior Citizens Welfare And Maintenance Act",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Skill-Development-Architecture-And-Pmkvy",
+        "topicName": "Skill Development Architecture And Pmkvy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Social-Audit-Mechanisms",
+        "topicName": "Social Audit Mechanisms",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Statutory-Pressure-Groups-And-Policy-Formulation",
+        "topicName": "Statutory Pressure Groups And Policy Formulation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Transgender-Persons-Protection-Of-Rights-Act-2019",
+        "topicName": "Transgender Persons Protection Of Rights Act 2019",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Tribal-Development-And-FRA-2006",
+        "topicName": "Tribal Development And FRA 2006",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Umang-And-Digilocker-Platforms",
+        "topicName": "Umang And Digilocker Platforms",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Unorganized-Workers-Welfare-And-E-shram",
+        "topicName": "Unorganized Workers Welfare And E shram",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Urban-Poverty-And-Housing-Governance",
+        "topicName": "Urban Poverty And Housing Governance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Welfare-Schemes-For-Scheduled-Castes",
+        "topicName": "Welfare Schemes For Scheduled Castes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Whistleblowers-Protection-Framework",
+        "topicName": "Whistleblowers Protection Framework",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "internal-security",
+    "subjectName": "Internal Security",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3000,
+    "pyqCount": 0,
+    "topicCount": 50,
+    "topics": [
+      {
+        "topicSlug": "Armed-Forces-Special-Powers-Act-(AFSPA)",
+        "topicName": "Armed Forces Special Powers Act (AFSPA)",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Artificial-Intelligence-In-Security-Operations",
+        "topicName": "Artificial Intelligence In Security Operations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Avalanche-Risks-In-Himalayan-States",
+        "topicName": "Avalanche Risks In Himalayan States",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Bioterrorism-And-Pandemic-Preparedness",
+        "topicName": "Bioterrorism And Pandemic Preparedness",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Border-Management-In-India",
+        "topicName": "Border Management In India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Chemical-Biological-Radiological-Nuclear-Threats",
+        "topicName": "Chemical Biological Radiological Nuclear Threats",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Coastal-Regulation-Zone-And-Security",
+        "topicName": "Coastal Regulation Zone And Security",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Coastal-Security-And-Maritime-Threats",
+        "topicName": "Coastal Security And Maritime Threats",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cold-Waves-And-Frost-Hazards",
+        "topicName": "Cold Waves And Frost Hazards",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Community-based-Disaster-Preparedness",
+        "topicName": "Community based Disaster Preparedness",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Counter-insurgency-Strategies",
+        "topicName": "Counter insurgency Strategies",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Critical-Infrastructure-Protection-Power-Telecom-Banking",
+        "topicName": "Critical Infrastructure Protection Power Telecom Banking",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cross-border-Terrorism",
+        "topicName": "Cross border Terrorism",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cyber-Terrorism-And-Digital-Threats",
+        "topicName": "Cyber Terrorism And Digital Threats",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cybersecurity-Policy-Of-India",
+        "topicName": "Cybersecurity Policy Of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cyclones-In-The-Indian-Ocean-Region",
+        "topicName": "Cyclones In The Indian Ocean Region",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Dark-Web-And-Internal-Security",
+        "topicName": "Dark Web And Internal Security",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Disaster-Insurance-And-Risk-Financing",
+        "topicName": "Disaster Insurance And Risk Financing",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Disaster-linked-Migration-And-Security-Implications",
+        "topicName": "Disaster linked Migration And Security Implications",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Disaster-Management-Act-2005",
+        "topicName": "Disaster Management Act 2005",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Disaster-management-internal-security",
+        "topicName": "Disaster management internal security",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Drone-Technology-And-Security-Risks",
+        "topicName": "Drone Technology And Security Risks",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Droughts-And-Desertification-In-India",
+        "topicName": "Droughts And Desertification In India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Earthquakes-In-India-Causes-And-Mitigation",
+        "topicName": "Earthquakes In India Causes And Mitigation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Fake-News-And-Information-Warfare",
+        "topicName": "Fake News And Information Warfare",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Flood-Management-In-India",
+        "topicName": "Flood Management In India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Heatwaves-And-Urban-Vulnerability",
+        "topicName": "Heatwaves And Urban Vulnerability",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Insurgency-In-North-east-India",
+        "topicName": "Insurgency In North east India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Intelligence-Agencies-In-India",
+        "topicName": "Intelligence Agencies In India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "International-Cooperation-In-Counter-terrorism",
+        "topicName": "International Cooperation In Counter terrorism",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Jammu-And-Kashmir-Security-Challenges",
+        "topicName": "Jammu And Kashmir Security Challenges",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Landslides-And-Himalayan-Vulnerability",
+        "topicName": "Landslides And Himalayan Vulnerability",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Left-wing-Extremism-Naxalism",
+        "topicName": "Left wing Extremism Naxalism",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Money-Laundering-And-Terror-Financing",
+        "topicName": "Money Laundering And Terror Financing",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Disaster-Management-Authority",
+        "topicName": "National Disaster Management Authority",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Disaster-Response-Force",
+        "topicName": "National Disaster Response Force",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Security-Act",
+        "topicName": "National Security Act",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Police-Reforms-And-Internal-Security",
+        "topicName": "Police Reforms And Internal Security",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Post-disaster-Rehabilitation-And-Reconstruction",
+        "topicName": "Post disaster Rehabilitation And Reconstruction",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Role-Of-Armed-Forces-In-Disaster-Relief",
+        "topicName": "Role Of Armed Forces In Disaster Relief",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Role-Of-BSF-CRPF-ITBP-In-Internal-Security",
+        "topicName": "Role Of BSF CRPF ITBP In Internal Security",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Role-Of-National-Security-Council",
+        "topicName": "Role Of National Security Council",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Role-Of-NGOs-In-Disaster-Management",
+        "topicName": "Role Of NGOs In Disaster Management",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sendai-Framework-For-Disaster-Risk-Reduction",
+        "topicName": "Sendai Framework For Disaster Risk Reduction",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Smart-Cities-And-Security-Challenges",
+        "topicName": "Smart Cities And Security Challenges",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Social-Media-And-Internal-Security",
+        "topicName": "Social Media And Internal Security",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Space-Security-And-Satellite-Vulnerability",
+        "topicName": "Space Security And Satellite Vulnerability",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "State-Disaster-Response-Forces",
+        "topicName": "State Disaster Response Forces",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Unlawful-Activities-(Prevention)-Act",
+        "topicName": "Unlawful Activities (Prevention) Act",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Volcanic-Hazards-Global-And-Indian-Context",
+        "topicName": "Volcanic Hazards Global And Indian Context",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "jurisprudence",
+    "subjectName": "Jurisprudence & Law",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3000,
+    "pyqCount": 0,
+    "topicCount": 50,
+    "topics": [
+      {
+        "topicSlug": "Alternative-Dispute-Resolution",
+        "topicName": "Alternative Dispute Resolution",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Armed-Forces-Powers",
+        "topicName": "Armed Forces Powers",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Asymmetric-Federalism-India",
+        "topicName": "Asymmetric Federalism India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cabinet-Committees-Role",
+        "topicName": "Cabinet Committees Role",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Checks-And-Balances",
+        "topicName": "Checks And Balances",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Classical-Languages-Criteria",
+        "topicName": "Classical Languages Criteria",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Coalition-Government-Dynamics",
+        "topicName": "Coalition Government Dynamics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Colorable-Legislation-Doctrine",
+        "topicName": "Colorable Legislation Doctrine",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Consolidated-Fund-India",
+        "topicName": "Consolidated Fund India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Constitutional-Morality-Concept",
+        "topicName": "Constitutional Morality Concept",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Contempt-Of-Court",
+        "topicName": "Contempt Of Court",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Contingency-Fund-India",
+        "topicName": "Contingency Fund India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cooperative-Federalism-Concept",
+        "topicName": "Cooperative Federalism Concept",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Curative-Petition-System",
+        "topicName": "Curative Petition System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Delegated-Legislation-Rules",
+        "topicName": "Delegated Legislation Rules",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Delimitation-Commission-Rules",
+        "topicName": "Delimitation Commission Rules",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Doctrine-Of-Eclipse",
+        "topicName": "Doctrine Of Eclipse",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Doctrine-Of-Severability",
+        "topicName": "Doctrine Of Severability",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Double-Jeopardy-Protection",
+        "topicName": "Double Jeopardy Protection",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Due-Process-Law",
+        "topicName": "Due Process Law",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Election-Commission-India",
+        "topicName": "Election Commission India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Electoral-Bonds-Scheme",
+        "topicName": "Electoral Bonds Scheme",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Equality-Before-Law",
+        "topicName": "Equality Before Law",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Free-Speech-Restrictions",
+        "topicName": "Free Speech Restrictions",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Gram-Nyayalayas-Act",
+        "topicName": "Gram Nyayalayas Act",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Inner-Line-Permit",
+        "topicName": "Inner Line Permit",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Inter-State-River-Disputes",
+        "topicName": "Inter State River Disputes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Legal-Services-Authority",
+        "topicName": "Legal Services Authority",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Lok-Adalats-Functioning",
+        "topicName": "Lok Adalats Functioning",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Lokpal-And-Lokayuktas",
+        "topicName": "Lokpal And Lokayuktas",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Minorities-Protection-Laws",
+        "topicName": "Minorities Protection Laws",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Model-Code-Conduct",
+        "topicName": "Model Code Conduct",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "No-Confidence-Motion",
+        "topicName": "No Confidence Motion",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Office-Of-Profit",
+        "topicName": "Office Of Profit",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Pardoning-Powers-President",
+        "topicName": "Pardoning Powers President",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Pith-And-Substance",
+        "topicName": "Pith And Substance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Preventive-Detention-Laws",
+        "topicName": "Preventive Detention Laws",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Representation-Of-People-Act",
+        "topicName": "Representation Of People Act",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Right-To-Education",
+        "topicName": "Right To Education",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Right-To-Privacy",
+        "topicName": "Right To Privacy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Right-To-Property",
+        "topicName": "Right To Property",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Rule-Of-Law",
+        "topicName": "Rule Of Law",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Self-Incrimination-Laws",
+        "topicName": "Self Incrimination Laws",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Separation-Of-Powers",
+        "topicName": "Separation Of Powers",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Subordinate-Courts-System",
+        "topicName": "Subordinate Courts System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Supreme-Court-Jurisdiction",
+        "topicName": "Supreme Court Jurisdiction",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Uniform-Civil-Code",
+        "topicName": "Uniform Civil Code",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Veto-Powers-President",
+        "topicName": "Veto Powers President",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Whips-Floor-Management",
+        "topicName": "Whips Floor Management",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Zonal-Councils-Framework",
+        "topicName": "Zonal Councils Framework",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "technology",
+    "subjectName": "Science & Technology",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 3000,
+    "pyqCount": 0,
+    "topicCount": 50,
+    "topics": [
+      {
+        "topicSlug": "5G-vs-6G-Technology",
+        "topicName": "5G vs 6G Technology",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Antimicrobial-Resistance",
+        "topicName": "Antimicrobial Resistance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Artificial-Intelligence",
+        "topicName": "Artificial Intelligence",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Augmented-Reality-vs-Virtual-Reality",
+        "topicName": "Augmented Reality vs Virtual Reality",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Big-Data",
+        "topicName": "Big Data",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biometrics",
+        "topicName": "Biometrics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biotechnology",
+        "topicName": "Biotechnology",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Blockchain-Technology",
+        "topicName": "Blockchain Technology",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cloud-Computing",
+        "topicName": "Cloud Computing",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "CRISPR-Cas9",
+        "topicName": "CRISPR Cas9",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cryogenic-Engines",
+        "topicName": "Cryogenic Engines",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cyber-Security",
+        "topicName": "Cyber Security",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Dark-Net-and-Deep-Web",
+        "topicName": "Dark Net and Deep Web",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Data-Localisation",
+        "topicName": "Data Localisation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Digital-Currencies",
+        "topicName": "Digital Currencies",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Encryption",
+        "topicName": "Encryption",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Gaganyaan-Mission",
+        "topicName": "Gaganyaan Mission",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Generative-AI",
+        "topicName": "Generative AI",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Genome-Sequencing",
+        "topicName": "Genome Sequencing",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "GM-Crops",
+        "topicName": "GM Crops",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "GPS-vs-NavIC",
+        "topicName": "GPS vs NavIC",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Internet-of-Things",
+        "topicName": "Internet of Things",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "James-Webb-vs-Hubble",
+        "topicName": "James Webb vs Hubble",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Launch-Vehicles",
+        "topicName": "Launch Vehicles",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Li-Fi-Technology",
+        "topicName": "Li Fi Technology",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Lunar-Missions",
+        "topicName": "Lunar Missions",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Metaverse",
+        "topicName": "Metaverse",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Monoclonal-Antibodies",
+        "topicName": "Monoclonal Antibodies",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Nanotechnology",
+        "topicName": "Nanotechnology",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Near-Field-Communication",
+        "topicName": "Near Field Communication",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Nuclear-Technology",
+        "topicName": "Nuclear Technology",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Optical-Fibre-Communication",
+        "topicName": "Optical Fibre Communication",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Orbits-of-Satellites",
+        "topicName": "Orbits of Satellites",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "OTT-and-IPTV",
+        "topicName": "OTT and IPTV",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Outer-Space-Treaty",
+        "topicName": "Outer Space Treaty",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Quantum-Computing",
+        "topicName": "Quantum Computing",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Radioisotopes",
+        "topicName": "Radioisotopes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Rare-Diseases",
+        "topicName": "Rare Diseases",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Reusable-Launch-Vehicles-RLV",
+        "topicName": "Reusable Launch Vehicles RLV",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Robotics",
+        "topicName": "Robotics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Semiconductor-Mission",
+        "topicName": "Semiconductor Mission",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Small-Satellite-Launch-Vehicle-SSLV",
+        "topicName": "Small Satellite Launch Vehicle SSLV",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Solar-Missions",
+        "topicName": "Solar Missions",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Space-Debris",
+        "topicName": "Space Debris",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Stem-Cell-Therapy",
+        "topicName": "Stem Cell Therapy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Supercomputers-in-India",
+        "topicName": "Supercomputers in India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Three-Parent-Baby",
+        "topicName": "Three Parent Baby",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Three-Stage-Nuclear-Program-of-India",
+        "topicName": "Three Stage Nuclear Program of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Vaccine-Platforms",
+        "topicName": "Vaccine Platforms",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Web-3-0",
+        "topicName": "Web 3 0",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "geography",
+    "subjectName": "Geography",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 2999,
+    "pyqCount": 0,
+    "topicCount": 50,
+    "topics": [
+      {
+        "topicSlug": "Agriculture-Cropping-Patterns",
+        "topicName": "Agriculture Cropping Patterns",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Bio-geographic-Zones-of-India",
+        "topicName": "Bio geographic Zones of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cash-Crops-Sugarcane-Cotton-Tea",
+        "topicName": "Cash Crops Sugarcane Cotton Tea",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Coastal-Plains-and-Islands",
+        "topicName": "Coastal Plains and Islands",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Composition-of-Atmosphere",
+        "topicName": "Composition of Atmosphere",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Continental-Drift-and-Plate-Tectonics",
+        "topicName": "Continental Drift and Plate Tectonics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cyclones-and-Anticyclones",
+        "topicName": "Cyclones and Anticyclones",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Demographic-Trends-Census-2011-",
+        "topicName": "Demographic Trends Census 2011",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Earthquakes-and-Volcanism",
+        "topicName": "Earthquakes and Volcanism",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ganga-Brahmaputra-System",
+        "topicName": "Ganga Brahmaputra System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Geological-Structure-of-India",
+        "topicName": "Geological Structure of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Geomorphic-Processes",
+        "topicName": "Geomorphic Processes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Global-Soil-Types",
+        "topicName": "Global Soil Types",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Himalayan-and-Peninsular-Rivers",
+        "topicName": "Himalayan and Peninsular Rivers",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Humidity-and-Precipitation-Types",
+        "topicName": "Humidity and Precipitation Types",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Indus-River-System",
+        "topicName": "Indus River System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Industrial-Clusters-of-India",
+        "topicName": "Industrial Clusters of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Insolation-and-Heat-Budget",
+        "topicName": "Insolation and Heat Budget",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Interior-of-the-Earth",
+        "topicName": "Interior of the Earth",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Landforms-Fluvial-Glacial-Aeolian",
+        "topicName": "Landforms Fluvial Glacial Aeolian",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Latitudes-and-Longitudes",
+        "topicName": "Latitudes and Longitudes",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Major-Food-Crops-Rice-and-Wheat",
+        "topicName": "Major Food Crops Rice and Wheat",
+        "questionCount": 59,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Map-Work-Global-Mountain-Ranges",
+        "topicName": "Map Work Global Mountain Ranges",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Map-Work-Important-Seas-and-Gulfs",
+        "topicName": "Map Work Important Seas and Gulfs",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Map-Work-Major-Rivers-of-the-World",
+        "topicName": "Map Work Major Rivers of the World",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Map-Work-Major-Straits-Canals",
+        "topicName": "Map Work Major Straits Canals",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mapping-Important-Passes-and-Peaks",
+        "topicName": "Mapping Important Passes and Peaks",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mechanism-of-Indian-Monsoon",
+        "topicName": "Mechanism of Indian Monsoon",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mineral-Resources-Iron-Coal",
+        "topicName": "Mineral Resources Iron Coal",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Multi-purpose-River-Projects-Dams",
+        "topicName": "Multi purpose River Projects Dams",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Highways-and-NHAI",
+        "topicName": "National Highways and NHAI",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Natural-Vegetation-Belts",
+        "topicName": "Natural Vegetation Belts",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Natural-Vegetation-Forest-Types",
+        "topicName": "Natural Vegetation Forest Types",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Non-Metallic-Minerals-and-Petroleum",
+        "topicName": "Non Metallic Minerals and Petroleum",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Northern-Plains-and-Peninsular-Plateau",
+        "topicName": "Northern Plains and Peninsular Plateau",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ocean-Currents",
+        "topicName": "Ocean Currents",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ocean-Relief-Features",
+        "topicName": "Ocean Relief Features",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ocean-Temperature-and-Salinity",
+        "topicName": "Ocean Temperature and Salinity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Origin-of-Universe-and-Solar-System",
+        "topicName": "Origin of Universe and Solar System",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Peninsular-River-Systems",
+        "topicName": "Peninsular River Systems",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Pressure-Belts-and-World-Wind-Systems",
+        "topicName": "Pressure Belts and World Wind Systems",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Railways-and-Major-Ports",
+        "topicName": "Railways and Major Ports",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Rocks-and-Minerals",
+        "topicName": "Rocks and Minerals",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Rotation-and-Revolution-of-Earth",
+        "topicName": "Rotation and Revolution of Earth",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Seasons-in-India-and-Western-Disturbances",
+        "topicName": "Seasons in India and Western Disturbances",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Soils-of-India-Classification",
+        "topicName": "Soils of India Classification",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "The-Himalayan-Range",
+        "topicName": "The Himalayan Range",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Tides-and-Coral-Reefs",
+        "topicName": "Tides and Coral Reefs",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Tribes-in-India-and-Their-Locations",
+        "topicName": "Tribes in India and Their Locations",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "World-Climate-Regions",
+        "topicName": "World Climate Regions",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "environment",
+    "subjectName": "Environment & Ecology",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 2994,
+    "pyqCount": 0,
+    "topicCount": 50,
+    "topics": [
+      {
+        "topicSlug": "Air-Pollution-and-AQI",
+        "topicName": "Air Pollution and AQI",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Animal-Welfare-Board",
+        "topicName": "Animal Welfare Board",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Aquatic-Ecosystems",
+        "topicName": "Aquatic Ecosystems",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Bio-indicators-and-Keystone-Species",
+        "topicName": "Bio indicators and Keystone Species",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biodiversity-Alpha-Beta-Gamma",
+        "topicName": "Biodiversity Alpha Beta Gamma",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biodiversity-Hotspots-in-India",
+        "topicName": "Biodiversity Hotspots in India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biofuels-and-Ethanol-Blending",
+        "topicName": "Biofuels and Ethanol Blending",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biogeochemical-Cycles",
+        "topicName": "Biogeochemical Cycles",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biological-Diversity-Act-2002",
+        "topicName": "Biological Diversity Act 2002",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Bioremediation-and-Phytoremediation",
+        "topicName": "Bioremediation and Phytoremediation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Biosphere-Reserves-MAB-Program",
+        "topicName": "Biosphere Reserves MAB Program",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Carbon-Trading-and-Carbon-Tax",
+        "topicName": "Carbon Trading and Carbon Tax",
+        "questionCount": 54,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "CITES-and-Wildlife-Trade",
+        "topicName": "CITES and Wildlife Trade",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Coastal-Regulation-Zones-CRZ",
+        "topicName": "Coastal Regulation Zones CRZ",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Desertification-and-UNCCD",
+        "topicName": "Desertification and UNCCD",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "E-Waste-and-Plastic-Waste-Rules",
+        "topicName": "E Waste and Plastic Waste Rules",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Eco-Mark-and-Green-Accounting",
+        "topicName": "Eco Mark and Green Accounting",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ecological-Pyramids",
+        "topicName": "Ecological Pyramids",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ecological-Succession",
+        "topicName": "Ecological Succession",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ecotone-and-Edge-Effect",
+        "topicName": "Ecotone and Edge Effect",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Environment-Protection-Act-1986",
+        "topicName": "Environment Protection Act 1986",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Environmental-Impact-Assessment",
+        "topicName": "Environmental Impact Assessment",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ex-situ-vs-In-situ-Conservation",
+        "topicName": "Ex situ vs In situ Conservation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Food-Chains-and-Webs",
+        "topicName": "Food Chains and Webs",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Forest-Conservation-Act",
+        "topicName": "Forest Conservation Act",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Greenhouse-Effect-and-Global-Warming",
+        "topicName": "Greenhouse Effect and Global Warming",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Human-Wildlife-Conflict",
+        "topicName": "Human Wildlife Conflict",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "INDCs-Panchamrit",
+        "topicName": "INDCs Panchamrit",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Invasive-Alien-Species",
+        "topicName": "Invasive Alien Species",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "IUCN-Red-List-Categories",
+        "topicName": "IUCN Red List Categories",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Mangroves-and-their-Importance",
+        "topicName": "Mangroves and their Importance",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Marine-National-Parks",
+        "topicName": "Marine National Parks",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Green-Tribunal-NGT",
+        "topicName": "National Green Tribunal NGT",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Parks-of-North-India",
+        "topicName": "National Parks of North India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "National-Parks-of-South-India",
+        "topicName": "National Parks of South India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Noise-and-Radioactive-Pollution",
+        "topicName": "Noise and Radioactive Pollution",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ocean-Acidification",
+        "topicName": "Ocean Acidification",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Organization-of-Life-in-Ecology",
+        "topicName": "Organization of Life in Ecology",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ozone-Layer-Depletion",
+        "topicName": "Ozone Layer Depletion",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Project-Elephant-and-MIKE",
+        "topicName": "Project Elephant and MIKE",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Project-Tiger-and-NTCA",
+        "topicName": "Project Tiger and NTCA",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Renewable-Energy-Targets",
+        "topicName": "Renewable Energy Targets",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Sacred-Groves-of-India",
+        "topicName": "Sacred Groves of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Schedule-Animals-of-WPA-1972",
+        "topicName": "Schedule Animals of WPA 1972",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Solid-Waste-Management",
+        "topicName": "Solid Waste Management",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Stockholm-and-Rotterdam-Conventions",
+        "topicName": "Stockholm and Rotterdam Conventions",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Terrestrial-Ecosystems",
+        "topicName": "Terrestrial Ecosystems",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "UNFCCC-and-COP-Meetings",
+        "topicName": "UNFCCC and COP Meetings",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Water-Pollution",
+        "topicName": "Water Pollution",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Wetlands-and-Ramsar-Sites",
+        "topicName": "Wetlands and Ramsar Sites",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "physics",
+    "subjectName": "Physics",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 2923,
+    "pyqCount": 0,
+    "topicCount": 50,
+    "topics": [
+      {
+        "topicSlug": "Acoustics-and-Sound-Waves",
+        "topicName": "Acoustics and Sound Waves",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Albedo-Effect-and-Blackbody-Radiation",
+        "topicName": "Albedo Effect and Blackbody Radiation",
+        "questionCount": 56,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Bioluminescence-and-Chemiluminescence",
+        "topicName": "Bioluminescence and Chemiluminescence",
+        "questionCount": 57,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Centrifugal-Vs-Centripetal-Forces",
+        "topicName": "Centrifugal Vs Centripetal Forces",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Cosmic-Microwave-Background-Radiation",
+        "topicName": "Cosmic Microwave Background Radiation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Dark-Matter-and-Dark-Energy",
+        "topicName": "Dark Matter and Dark Energy",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Diffraction-and-Interference",
+        "topicName": "Diffraction and Interference",
+        "questionCount": 55,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Doppler-Effect",
+        "topicName": "Doppler Effect",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Elasticity-and-Stress-Strain-Physics",
+        "topicName": "Elasticity and Stress Strain Physics",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Electromagnetic-Induction",
+        "topicName": "Electromagnetic Induction",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Escape-Velocity-and-Orbital-Speed",
+        "topicName": "Escape Velocity and Orbital Speed",
+        "questionCount": 51,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Friction-Dynamics",
+        "topicName": "Friction Dynamics",
+        "questionCount": 55,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Geomagnetism-Of-Earth",
+        "topicName": "Geomagnetism Of Earth",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Gravitational-Waves",
+        "topicName": "Gravitational Waves",
+        "questionCount": 59,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Heisenberg-Uncertainty-Principle",
+        "topicName": "Heisenberg Uncertainty Principle",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Infrared-Radiation",
+        "topicName": "Infrared Radiation",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Infrasound-and-Ultrasound",
+        "topicName": "Infrasound and Ultrasound",
+        "questionCount": 56,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Kepler-Laws-Of-Planetary-Motion",
+        "topicName": "Kepler Laws Of Planetary Motion",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Lagrange-Points",
+        "topicName": "Lagrange Points",
+        "questionCount": 59,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Laser-Technology",
+        "topicName": "Laser Technology",
+        "questionCount": 54,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Latent-Heat-and-Thermodynamics",
+        "topicName": "Latent Heat and Thermodynamics",
+        "questionCount": 57,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Led-Vs-Oled-Vs-Amoled",
+        "topicName": "Led Vs Oled Vs Amoled",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Lenses-and-Human-Vision",
+        "topicName": "Lenses and Human Vision",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Microwave-Physics",
+        "topicName": "Microwave Physics",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Nanophysics-and-Quantum-Dots",
+        "topicName": "Nanophysics and Quantum Dots",
+        "questionCount": 55,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Neutrino-Physics",
+        "topicName": "Neutrino Physics",
+        "questionCount": 59,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Nuclear-Fission-Vs-Fusion",
+        "topicName": "Nuclear Fission Vs Fusion",
+        "questionCount": 56,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Orbital-Mechanics",
+        "topicName": "Orbital Mechanics",
+        "questionCount": 55,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Particle-Accelerators",
+        "topicName": "Particle Accelerators",
+        "questionCount": 59,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Photovoltaic-Effect",
+        "topicName": "Photovoltaic Effect",
+        "questionCount": 58,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Piezoelectricity",
+        "topicName": "Piezoelectricity",
+        "questionCount": 59,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Polarization-Of-Light",
+        "topicName": "Polarization Of Light",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Quantum-Entanglement",
+        "topicName": "Quantum Entanglement",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Quantum-Superposition",
+        "topicName": "Quantum Superposition",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Radioisotopes-and-Half-Life",
+        "topicName": "Radioisotopes and Half Life",
+        "questionCount": 59,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Refraction-and-Atmospheric-Phenomenon",
+        "topicName": "Refraction and Atmospheric Phenomenon",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Scattering-Of-Light",
+        "topicName": "Scattering Of Light",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Semiconductor-Physics",
+        "topicName": "Semiconductor Physics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Standard-Model-Of-Particle-Physics",
+        "topicName": "Standard Model Of Particle Physics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Superconductivity",
+        "topicName": "Superconductivity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Surface-Tension-and-Capillarity",
+        "topicName": "Surface Tension and Capillarity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Terahertz-Radiation",
+        "topicName": "Terahertz Radiation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Thermoelectricity",
+        "topicName": "Thermoelectricity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Three-Stage-Nuclear-Program-of-India",
+        "topicName": "Three Stage Nuclear Program of India",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Time-Dilation-and-Relativity",
+        "topicName": "Time Dilation and Relativity",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Total-Internal-Reflection",
+        "topicName": "Total Internal Reflection",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Ultraviolet-Radiation",
+        "topicName": "Ultraviolet Radiation",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Viscosity-and-Fluid-Dynamics",
+        "topicName": "Viscosity and Fluid Dynamics",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "Wave-Particle-Duality",
+        "topicName": "Wave Particle Duality",
+        "questionCount": 60,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "X-rays-and-Gamma-Rays",
+        "topicName": "X rays and Gamma Rays",
+        "questionCount": 60,
+        "pyqCount": 0
+      }
+    ]
+  },
+  {
+    "subjectSlug": "pyq",
+    "subjectName": "Previous Year Questions",
+    "sections": [
+      "upsc"
+    ],
+    "totalQuestions": 2568,
+    "pyqCount": 2568,
+    "topicCount": 32,
+    "topics": [
+      {
+        "topicSlug": "2011-UPSC-Prelims-GS1",
+        "topicName": "2011 UPSC Prelims GS1",
+        "questionCount": 95,
+        "pyqCount": 95
+      },
+      {
+        "topicSlug": "2011-UPSC-Prelims-GS2",
+        "topicName": "2011 UPSC Prelims GS2",
+        "questionCount": 74,
+        "pyqCount": 74
+      },
+      {
+        "topicSlug": "2012-UPSC-Prelims-GS1",
+        "topicName": "2012 UPSC Prelims GS1",
+        "questionCount": 100,
+        "pyqCount": 100
+      },
+      {
+        "topicSlug": "2012-UPSC-Prelims-GS2",
+        "topicName": "2012 UPSC Prelims GS2",
+        "questionCount": 78,
+        "pyqCount": 78
+      },
+      {
+        "topicSlug": "2013-UPSC-Prelims-GS1",
+        "topicName": "2013 UPSC Prelims GS1",
+        "questionCount": 100,
+        "pyqCount": 100
+      },
+      {
+        "topicSlug": "2013-UPSC-Prelims-GS2",
+        "topicName": "2013 UPSC Prelims GS2",
+        "questionCount": 62,
+        "pyqCount": 62
+      },
+      {
+        "topicSlug": "2014-UPSC-Prelims-GS1",
+        "topicName": "2014 UPSC Prelims GS1",
+        "questionCount": 96,
+        "pyqCount": 96
+      },
+      {
+        "topicSlug": "2014-UPSC-Prelims-GS2",
+        "topicName": "2014 UPSC Prelims GS2",
+        "questionCount": 66,
+        "pyqCount": 66
+      },
+      {
+        "topicSlug": "2015-UPSC-Prelims-GS1",
+        "topicName": "2015 UPSC Prelims GS1",
+        "questionCount": 102,
+        "pyqCount": 102
+      },
+      {
+        "topicSlug": "2015-UPSC-Prelims-GS2",
+        "topicName": "2015 UPSC Prelims GS2",
+        "questionCount": 50,
+        "pyqCount": 50
+      },
+      {
+        "topicSlug": "2016-UPSC-Prelims-GS1",
+        "topicName": "2016 UPSC Prelims GS1",
+        "questionCount": 108,
+        "pyqCount": 108
+      },
+      {
+        "topicSlug": "2016-UPSC-Prelims-GS2",
+        "topicName": "2016 UPSC Prelims GS2",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2017-UPSC-Prelims-GS1",
+        "topicName": "2017 UPSC Prelims GS1",
+        "questionCount": 108,
+        "pyqCount": 108
+      },
+      {
+        "topicSlug": "2017-UPSC-Prelims-GS2",
+        "topicName": "2017 UPSC Prelims GS2",
+        "questionCount": 59,
+        "pyqCount": 59
+      },
+      {
+        "topicSlug": "2018-UPSC-Prelims-GS1",
+        "topicName": "2018 UPSC Prelims GS1",
+        "questionCount": 104,
+        "pyqCount": 104
+      },
+      {
+        "topicSlug": "2018-UPSC-Prelims-GS2",
+        "topicName": "2018 UPSC Prelims GS2",
+        "questionCount": 58,
+        "pyqCount": 58
+      },
+      {
+        "topicSlug": "2019-UPSC-Prelims-GS1",
+        "topicName": "2019 UPSC Prelims GS1",
+        "questionCount": 107,
+        "pyqCount": 107
+      },
+      {
+        "topicSlug": "2019-UPSC-Prelims-GS2",
+        "topicName": "2019 UPSC Prelims GS2",
+        "questionCount": 54,
+        "pyqCount": 54
+      },
+      {
+        "topicSlug": "2020-UPSC-Prelims-GS1",
+        "topicName": "2020 UPSC Prelims GS1",
+        "questionCount": 107,
+        "pyqCount": 107
+      },
+      {
+        "topicSlug": "2020-UPSC-Prelims-GS2",
+        "topicName": "2020 UPSC Prelims GS2",
+        "questionCount": 61,
+        "pyqCount": 61
+      },
+      {
+        "topicSlug": "2021-UPSC-Prelims-GS1",
+        "topicName": "2021 UPSC Prelims GS1",
+        "questionCount": 100,
+        "pyqCount": 100
+      },
+      {
+        "topicSlug": "2021-UPSC-Prelims-GS2",
+        "topicName": "2021 UPSC Prelims GS2",
+        "questionCount": 60,
+        "pyqCount": 60
+      },
+      {
+        "topicSlug": "2022-UPSC-Prelims-GS1",
+        "topicName": "2022 UPSC Prelims GS1",
+        "questionCount": 102,
+        "pyqCount": 102
+      },
+      {
+        "topicSlug": "2022-UPSC-Prelims-GS2",
+        "topicName": "2022 UPSC Prelims GS2",
+        "questionCount": 65,
+        "pyqCount": 65
+      },
+      {
+        "topicSlug": "2023-UPSC-Prelims-GS1",
+        "topicName": "2023 UPSC Prelims GS1",
+        "questionCount": 100,
+        "pyqCount": 100
+      },
+      {
+        "topicSlug": "2023-UPSC-Prelims-GS2",
+        "topicName": "2023 UPSC Prelims GS2",
+        "questionCount": 67,
+        "pyqCount": 67
+      },
+      {
+        "topicSlug": "2024-UPSC-Prelims-GS1",
+        "topicName": "2024 UPSC Prelims GS1",
+        "questionCount": 100,
+        "pyqCount": 100
+      },
+      {
+        "topicSlug": "2024-UPSC-Prelims-GS2",
+        "topicName": "2024 UPSC Prelims GS2",
+        "questionCount": 76,
+        "pyqCount": 76
+      },
+      {
+        "topicSlug": "2025-UPSC-Prelims-GS1",
+        "topicName": "2025 UPSC Prelims GS1",
+        "questionCount": 100,
+        "pyqCount": 100
+      },
+      {
+        "topicSlug": "2025-UPSC-Prelims-GS2",
+        "topicName": "2025 UPSC Prelims GS2",
+        "questionCount": 48,
+        "pyqCount": 48
+      },
+      {
+        "topicSlug": "2026-UPSC-Prelims-GS1",
+        "topicName": "2026 UPSC Prelims GS1",
+        "questionCount": 100,
+        "pyqCount": 100
+      },
+      {
+        "topicSlug": "2026-UPSC-Prelims-GS2",
+        "topicName": "2026 UPSC Prelims GS2",
+        "questionCount": 1,
+        "pyqCount": 1
+      }
+    ]
+  },
+  {
+    "subjectSlug": "current-affairs",
+    "subjectName": "Current Affairs",
+    "sections": [
+      "random",
+      "upsc"
+    ],
+    "totalQuestions": 1036,
+    "pyqCount": 0,
+    "topicCount": 21,
+    "topics": [
+      {
+        "topicSlug": "2026-05",
+        "topicName": "2026 05",
+        "questionCount": 95,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-06",
+        "topicName": "2026 06",
+        "questionCount": 145,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-07",
+        "topicName": "2026 07",
+        "questionCount": 155,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-08",
+        "topicName": "2026 08",
+        "questionCount": 155,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-09",
+        "topicName": "2026 09",
+        "questionCount": 130,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-10",
+        "topicName": "2026 10",
+        "questionCount": 145,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-11",
+        "topicName": "2026 11",
+        "questionCount": 145,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-02",
+        "topicName": "2026 12 02",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-03",
+        "topicName": "2026 12 03",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-04",
+        "topicName": "2026 12 04",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-05",
+        "topicName": "2026 12 05",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-07",
+        "topicName": "2026 12 07",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-09",
+        "topicName": "2026 12 09",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-12",
+        "topicName": "2026 12 12",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-15",
+        "topicName": "2026 12 15",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-16",
+        "topicName": "2026 12 16",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-17",
+        "topicName": "2026 12 17",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-18",
+        "topicName": "2026 12 18",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-24",
+        "topicName": "2026 12 24",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "2026-12-27",
+        "topicName": "2026 12 27",
+        "questionCount": 5,
+        "pyqCount": 0
+      },
+      {
+        "topicSlug": "random-current-affairs",
+        "topicName": "Random Mix (Current Affairs)",
+        "questionCount": 1,
+        "pyqCount": 0
+      }
+    ]
+  }
+]

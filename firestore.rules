@@ -1,0 +1,258 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Global default-deny safety net
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    function isSignedIn() {
+      return request.auth != null;
+    }
+
+    function isVerified() {
+      return isSignedIn() && request.auth.token.email_verified == true;
+    }
+
+    function isOwner(userId) {
+      return isVerified() && request.auth.uid == userId;
+    }
+
+    function isAdmin() {
+      return isVerified() && request.auth.token.email == 'instill007@gmail.com';
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function existing() {
+      return resource.data;
+    }
+
+    function isValidId(id) {
+      return id is string && id.size() >= 1 && id.size() <= 128 && id.matches('^[a-zA-Z0-9_\\-]+$');
+    }
+
+    function isValidSubjectSlug(slug) {
+      return slug is string && slug.size() >= 1 && slug.size() <= 80 && slug.matches('^[a-z0-9\\-]+$');
+    }
+
+    function isValidString(val, minLen, maxLen) {
+      return val is string && val.size() >= minLen && val.size() <= maxLen;
+    }
+
+    function isValidQuestion(data) {
+      return data.keys().hasAll([
+          'id', 'question', 'options', 'answer', 'answerIndex', 'answerLetter',
+          'explanation', 'subjectSlug', 'subjectName', 'topicSlug', 'topicName',
+          'section', 'isPyq', 'examYear', 'paper', 'questionFormat',
+          'hasExplanation', 'hasImage', 'imageUrl', 'metaTags', 'questionIndex',
+          'wordCount', 'randBucket'
+        ])
+        && data.keys().hasOnly([
+          'id', 'question', 'options', 'answer', 'answerIndex', 'answerLetter',
+          'explanation', 'subjectSlug', 'subjectName', 'topicSlug', 'topicName',
+          'section', 'isPyq', 'examYear', 'paper', 'questionFormat',
+          'hasExplanation', 'hasImage', 'imageUrl', 'metaTags', 'questionIndex',
+          'wordCount', 'randBucket'
+        ])
+        && isValidId(data.id)
+        && isValidString(data.question, 1, 12000)
+        && data.options is list && data.options.size() <= 6
+        && (data.options.size() == 0 || data.options[0] is string)
+        && isValidString(data.answer, 0, 2000)
+        && data.answerIndex is int && data.answerIndex >= -1 && data.answerIndex <= 5
+        && isValidString(data.answerLetter, 0, 2)
+        && isValidString(data.explanation, 0, 16000)
+        && isValidSubjectSlug(data.subjectSlug)
+        && isValidString(data.subjectName, 1, 120)
+        && isValidString(data.topicSlug, 1, 200)
+        && isValidString(data.topicName, 1, 200)
+        && data.section in ['upsc', 'random', 'bpsc', 'uppcs']
+        && data.isPyq is bool
+        && (data.examYear == null || (data.examYear is int && data.examYear >= 1950 && data.examYear <= 2100))
+        && (data.paper == null || isValidString(data.paper, 1, 80))
+        && isValidString(data.questionFormat, 1, 48)
+        && data.hasExplanation is bool
+        && data.hasImage is bool
+        && (data.imageUrl == null || isValidString(data.imageUrl, 1, 1000))
+        && data.metaTags is list && data.metaTags.size() <= 12
+        && (data.metaTags.size() == 0 || data.metaTags[0] is string)
+        && data.questionIndex is int && data.questionIndex >= 0
+        && data.wordCount is int && data.wordCount >= 0
+        && data.randBucket is int && data.randBucket >= 0 && data.randBucket <= 999;
+    }
+
+    function isValidTaxonomySubject(data) {
+      return data.keys().hasAll([
+          'subjectSlug', 'subjectName', 'sections', 'totalQuestions',
+          'pyqCount', 'topicCount', 'topics'
+        ])
+        && data.keys().hasOnly([
+          'subjectSlug', 'subjectName', 'sections', 'totalQuestions',
+          'pyqCount', 'topicCount', 'topics'
+        ])
+        && isValidSubjectSlug(data.subjectSlug)
+        && isValidString(data.subjectName, 1, 120)
+        && data.sections is list && data.sections.size() <= 10
+        && (data.sections.size() == 0 || data.sections[0] is string)
+        && data.totalQuestions is int && data.totalQuestions >= 0
+        && data.pyqCount is int && data.pyqCount >= 0
+        && data.topicCount is int && data.topicCount >= 0
+        && data.topics is list && data.topics.size() <= 150
+        && (data.topics.size() == 0 || data.topics[0] is map);
+    }
+
+    function isValidAppStats(data) {
+      return data.keys().hasAll(['totalQuestions', 'sections', 'papers', 'examYears', 'updatedAt'])
+        && data.keys().hasOnly(['totalQuestions', 'sections', 'papers', 'examYears', 'updatedAt'])
+        && data.totalQuestions is int && data.totalQuestions >= 0
+        && data.sections is list && data.sections.size() <= 12
+        && (data.sections.size() == 0 || data.sections[0] is string)
+        && data.papers is list && data.papers.size() <= 20
+        && (data.papers.size() == 0 || data.papers[0] is string)
+        && data.examYears is list && data.examYears.size() <= 50
+        && (data.examYears.size() == 0 || data.examYears[0] is int)
+        && data.updatedAt == request.time;
+    }
+
+    function isValidSyncProgress(data) {
+      return data.keys().hasAll(['uploadedCount', 'totalAvailable', 'taxonomySynced', 'updatedAt'])
+        && data.keys().hasOnly(['uploadedCount', 'totalAvailable', 'taxonomySynced', 'updatedAt'])
+        && data.uploadedCount is int && data.uploadedCount >= 0
+        && data.totalAvailable is int && data.totalAvailable >= 0
+        && data.taxonomySynced is bool
+        && data.updatedAt == request.time;
+    }
+
+    function isValidPreferences(data) {
+      return data.keys().hasAll(['ownerId', 'theme', 'chunkSize', 'negativeMarking', 'updatedAt'])
+        && data.keys().hasOnly(['ownerId', 'theme', 'chunkSize', 'negativeMarking', 'updatedAt'])
+        && isValidId(data.ownerId)
+        && data.ownerId == request.auth.uid
+        && data.theme in ['light', 'beige', 'dark']
+        && data.chunkSize in [10, 15]
+        && data.negativeMarking is bool
+        && data.updatedAt == request.time;
+    }
+
+    function isValidBookmark(data) {
+      return data.keys().hasAll([
+          'ownerId', 'questionId', 'type', 'subjectName', 'topicName',
+          'questionPreview', 'questionData', 'savedAtMillis', 'updatedAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'questionId', 'type', 'subjectName', 'topicName',
+          'questionPreview', 'questionData', 'savedAtMillis', 'updatedAt'
+        ])
+        && isValidId(data.ownerId)
+        && data.ownerId == request.auth.uid
+        && isValidId(data.questionId)
+        && data.type in ['bookmark', 'mistake']
+        && isValidString(data.subjectName, 1, 120)
+        && isValidString(data.topicName, 1, 200)
+        && isValidString(data.questionPreview, 0, 400)
+        && data.questionData is map
+        && isValidQuestion(data.questionData)
+        && data.savedAtMillis is int && data.savedAtMillis > 0
+        && data.updatedAt == request.time;
+    }
+
+    function isValidAttempt(data) {
+      return data.keys().hasAll([
+          'ownerId', 'id', 'subjectSlug', 'topicSlug', 'topicName',
+          'totalQuestions', 'correctCount', 'wrongCount', 'skippedCount',
+          'score', 'maxScore', 'timestampMillis', 'createdAt'
+        ])
+        && data.keys().hasOnly([
+          'ownerId', 'id', 'subjectSlug', 'topicSlug', 'topicName',
+          'totalQuestions', 'correctCount', 'wrongCount', 'skippedCount',
+          'score', 'maxScore', 'timestampMillis', 'createdAt'
+        ])
+        && isValidId(data.ownerId)
+        && data.ownerId == request.auth.uid
+        && isValidId(data.id)
+        && isValidString(data.subjectSlug, 1, 80)
+        && isValidString(data.topicSlug, 1, 200)
+        && isValidString(data.topicName, 1, 200)
+        && data.totalQuestions is int && data.totalQuestions >= 1 && data.totalQuestions <= 50
+        && data.correctCount is int && data.correctCount >= 0 && data.correctCount <= data.totalQuestions
+        && data.wrongCount is int && data.wrongCount >= 0 && data.wrongCount <= data.totalQuestions
+        && data.skippedCount is int && data.skippedCount >= 0 && data.skippedCount <= data.totalQuestions
+        && (data.score is int || data.score is float)
+        && (data.maxScore is int || data.maxScore is float)
+        && data.timestampMillis is int && data.timestampMillis > 0
+        && data.createdAt == request.time;
+    }
+
+    // Public question bank — admin-only writes
+    match /questions/{questionId} {
+      allow get: if isValidId(questionId);
+      allow list: if true;
+      allow create: if isAdmin() && isValidId(questionId) && isValidQuestion(incoming()) && incoming().id == questionId;
+      allow update: if isAdmin() && isValidId(questionId) && isValidQuestion(incoming()) && incoming().id == existing().id;
+      allow delete: if isAdmin() && isValidId(questionId);
+    }
+
+    // Pre-aggregated taxonomy subjects — admin-only writes
+    match /taxonomy_subjects/{subjectSlug} {
+      allow get: if isValidSubjectSlug(subjectSlug);
+      allow list: if true;
+      allow create: if isAdmin() && isValidSubjectSlug(subjectSlug) && isValidTaxonomySubject(incoming()) && incoming().subjectSlug == subjectSlug;
+      allow update: if isAdmin() && isValidSubjectSlug(subjectSlug) && isValidTaxonomySubject(incoming()) && incoming().subjectSlug == existing().subjectSlug;
+      allow delete: if isAdmin() && isValidSubjectSlug(subjectSlug);
+    }
+
+    // Global metadata stats (metadata/app_stats) — admin-only writes
+    match /metadata/{docId} {
+      allow get: if isValidId(docId);
+      allow list: if true;
+      allow create: if isAdmin() && isValidId(docId) && isValidAppStats(incoming());
+      allow update: if isAdmin() && isValidId(docId) && isValidAppStats(incoming());
+      allow delete: if isAdmin() && isValidId(docId);
+    }
+
+    // Admin-only resumable sync checkpoint
+    match /sync_state/{docId} {
+      allow get: if isAdmin() && isValidId(docId);
+      allow list: if isAdmin();
+      allow create, update: if isAdmin() && isValidId(docId) && isValidSyncProgress(incoming());
+      allow delete: if isAdmin() && isValidId(docId);
+    }
+
+    // Private per-user collections (strictly owner-isolated)
+    match /users/{userId} {
+      allow read, write: if false;
+
+      match /preferences/{prefId} {
+        allow get: if isOwner(userId) && isValidId(prefId);
+        allow list: if isOwner(userId) && existing().ownerId == request.auth.uid;
+        allow create: if isOwner(userId) && isValidId(prefId) && isValidPreferences(incoming());
+        allow update: if isOwner(userId) && isValidId(prefId) && isValidPreferences(incoming())
+          && incoming().ownerId == existing().ownerId
+          && incoming().diff(existing()).affectedKeys().hasOnly(['theme', 'chunkSize', 'negativeMarking', 'updatedAt']);
+        allow delete: if isOwner(userId) && isValidId(prefId);
+      }
+
+      match /bookmarks/{questionId} {
+        allow get: if isOwner(userId) && isValidId(questionId);
+        allow list: if isOwner(userId) && existing().ownerId == request.auth.uid;
+        allow create: if isOwner(userId) && isValidId(questionId) && isValidBookmark(incoming()) && incoming().questionId == questionId;
+        allow update: if isOwner(userId) && isValidId(questionId) && isValidBookmark(incoming())
+          && incoming().ownerId == existing().ownerId
+          && incoming().questionId == existing().questionId
+          && incoming().diff(existing()).affectedKeys().hasOnly(['type', 'questionPreview', 'savedAtMillis', 'updatedAt']);
+        allow delete: if isOwner(userId) && isValidId(questionId);
+      }
+
+      match /attempts/{attemptId} {
+        allow get: if isOwner(userId) && isValidId(attemptId);
+        allow list: if isOwner(userId) && existing().ownerId == request.auth.uid;
+        allow create: if isOwner(userId) && isValidId(attemptId) && isValidAttempt(incoming()) && incoming().id == attemptId;
+        allow update: if false;
+        allow delete: if isOwner(userId) && isValidId(attemptId);
+      }
+    }
+  }
+}

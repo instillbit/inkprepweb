@@ -1,0 +1,191 @@
+{
+  "entities": {
+    "Question": {
+      "title": "Question",
+      "description": "Cleaned UPSC / State PCS MCQ document stored in Firestore without crawler-only metadata.",
+      "type": "object",
+      "properties": {
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "question": { "type": "string", "minLength": 1, "maxLength": 12000 },
+        "options": { "type": "array", "description": "MCQ options A..D (up to 6)" },
+        "answer": { "type": "string", "maxLength": 2000 },
+        "answerIndex": { "type": "integer", "description": "0-based answer index (-1 if unresolved)" },
+        "answerLetter": { "type": "string", "maxLength": 2 },
+        "explanation": { "type": "string", "maxLength": 16000 },
+        "subjectSlug": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[a-z0-9\\-]+$" },
+        "subjectName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "topicSlug": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "topicName": { "type": "string", "minLength": 1, "maxLength": 200 },
+        "section": { "type": "string", "enum": ["upsc", "random", "bpsc", "uppcs"] },
+        "isPyq": { "type": "boolean" },
+        "examYear": { "type": "integer", "description": "Nullable exam year" },
+        "paper": { "type": "string", "maxLength": 80 },
+        "questionFormat": { "type": "string", "maxLength": 48 },
+        "hasExplanation": { "type": "boolean" },
+        "hasImage": { "type": "boolean" },
+        "imageUrl": { "type": "string", "maxLength": 1000 },
+        "metaTags": { "type": "array", "description": "Up to 12 searchable tags" },
+        "questionIndex": { "type": "integer" },
+        "wordCount": { "type": "integer" },
+        "randBucket": { "type": "integer", "description": "0..999 random sampling bucket" }
+      },
+      "required": [
+        "id",
+        "question",
+        "options",
+        "answer",
+        "answerIndex",
+        "answerLetter",
+        "explanation",
+        "subjectSlug",
+        "subjectName",
+        "topicSlug",
+        "topicName",
+        "section",
+        "isPyq",
+        "questionFormat",
+        "hasExplanation",
+        "hasImage",
+        "metaTags",
+        "questionIndex",
+        "wordCount",
+        "randBucket"
+      ]
+    },
+    "TaxonomySubject": {
+      "title": "TaxonomySubject",
+      "description": "Pre-aggregated subject and nested topic counts for low-read browsing.",
+      "type": "object",
+      "properties": {
+        "subjectSlug": { "type": "string", "minLength": 1, "maxLength": 80, "pattern": "^[a-z0-9\\-]+$" },
+        "subjectName": { "type": "string", "minLength": 1, "maxLength": 120 },
+        "sections": { "type": "array" },
+        "totalQuestions": { "type": "integer" },
+        "pyqCount": { "type": "integer" },
+        "topicCount": { "type": "integer" },
+        "topics": { "type": "array" }
+      },
+      "required": ["subjectSlug", "subjectName", "sections", "totalQuestions", "pyqCount", "topicCount", "topics"]
+    },
+    "AppStats": {
+      "title": "AppStats",
+      "description": "Global metadata stats for filter chips and sync status.",
+      "type": "object",
+      "properties": {
+        "totalQuestions": { "type": "integer" },
+        "sections": { "type": "array" },
+        "papers": { "type": "array" },
+        "examYears": { "type": "array" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["totalQuestions", "sections", "papers", "examYears", "updatedAt"]
+    },
+    "UserPreferences": {
+      "title": "UserPreferences",
+      "description": "Per-user UI theme and practice configuration.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "theme": { "type": "string", "enum": ["light", "beige", "dark"] },
+        "chunkSize": { "type": "integer", "enum": [10, 15] },
+        "negativeMarking": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "theme", "chunkSize", "negativeMarking", "updatedAt"]
+    },
+    "SavedQuestionRecord": {
+      "title": "SavedQuestionRecord",
+      "description": "User bookmark or auto-captured mistake record.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "questionId": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "type": { "type": "string", "enum": ["bookmark", "mistake"] },
+        "subjectName": { "type": "string", "maxLength": 120 },
+        "topicName": { "type": "string", "maxLength": 200 },
+        "questionPreview": { "type": "string", "maxLength": 400 },
+        "questionData": { "type": "object" },
+        "savedAtMillis": { "type": "integer" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["ownerId", "questionId", "type", "subjectName", "topicName", "questionPreview", "questionData", "savedAtMillis", "updatedAt"]
+    },
+    "ChunkAttempt": {
+      "title": "ChunkAttempt",
+      "description": "Immutable evaluation summary for a 10 or 15 question practice set.",
+      "type": "object",
+      "properties": {
+        "ownerId": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "id": { "type": "string", "minLength": 1, "maxLength": 128, "pattern": "^[a-zA-Z0-9_\\-]+$" },
+        "subjectSlug": { "type": "string", "maxLength": 80 },
+        "topicSlug": { "type": "string", "maxLength": 200 },
+        "topicName": { "type": "string", "maxLength": 200 },
+        "totalQuestions": { "type": "integer" },
+        "correctCount": { "type": "integer" },
+        "wrongCount": { "type": "integer" },
+        "skippedCount": { "type": "integer" },
+        "score": { "type": "number" },
+        "maxScore": { "type": "number" },
+        "timestampMillis": { "type": "integer" },
+        "createdAt": { "type": "string", "format": "date-time" }
+      },
+      "required": [
+        "ownerId",
+        "id",
+        "subjectSlug",
+        "topicSlug",
+        "topicName",
+        "totalQuestions",
+        "correctCount",
+        "wrongCount",
+        "skippedCount",
+        "score",
+        "maxScore",
+        "timestampMillis",
+        "createdAt"
+      ]
+    },
+    "SyncProgress": {
+      "title": "SyncProgress",
+      "description": "Admin-only resumable Firestore upload checkpoint.",
+      "type": "object",
+      "properties": {
+        "uploadedCount": { "type": "integer" },
+        "totalAvailable": { "type": "integer" },
+        "taxonomySynced": { "type": "boolean" },
+        "updatedAt": { "type": "string", "format": "date-time" }
+      },
+      "required": ["uploadedCount", "totalAvailable", "taxonomySynced", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/questions/{questionId}": {
+      "schema": { "$ref": "#/entities/Question" },
+      "description": "Publicly readable cleaned MCQ repository; admin-only writes."
+    },
+    "/taxonomy_subjects/{subjectSlug}": {
+      "schema": { "$ref": "#/entities/TaxonomySubject" },
+      "description": "Pre-aggregated subject and nested topic counts; publicly readable, admin-only writes."
+    },
+    "/metadata/{docId}": {
+      "schema": { "$ref": "#/entities/AppStats" },
+      "description": "Global metadata stats (app_stats); publicly readable, admin-only writes."
+    },
+    "/sync_state/{docId}": {
+      "schema": { "$ref": "#/entities/SyncProgress" },
+      "description": "Admin-only checkpoint for resumable client batch sync."
+    },
+    "/users/{userId}/preferences/{prefId}": {
+      "schema": { "$ref": "#/entities/UserPreferences" },
+      "description": "Owner-only theme, chunk size (10 or 15), and negative marking preferences."
+    },
+    "/users/{userId}/bookmarks/{questionId}": {
+      "schema": { "$ref": "#/entities/SavedQuestionRecord" },
+      "description": "Owner-only saved bookmarks and mistakes."
+    },
+    "/users/{userId}/attempts/{attemptId}": {
+      "schema": { "$ref": "#/entities/ChunkAttempt" },
+      "description": "Owner-only immutable practice set attempt history."
+    }
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "indexes": [
+    {
+      "collectionGroup": "questions",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "subjectSlug", "order": "ASCENDING" },
+        { "fieldPath": "topicSlug", "order": "ASCENDING" },
+        { "fieldPath": "questionIndex", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "questions",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "section", "order": "ASCENDING" },
+        { "fieldPath": "isPyq", "order": "ASCENDING" },
+        { "fieldPath": "examYear", "order": "DESCENDING" },
+        { "fieldPath": "questionIndex", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "questions",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "subjectSlug", "order": "ASCENDING" },
+        { "fieldPath": "topicSlug", "order": "ASCENDING" },
+        { "fieldPath": "randBucket", "order": "ASCENDING" }
+      ]
+    },
+    {
+      "collectionGroup": "questions",
+      "queryScope": "COLLECTION",
+      "fields": [
+        { "fieldPath": "metaTags", "arrayConfig": "CONTAINS" },
+        { "fieldPath": "randBucket", "order": "ASCENDING" }
+      ]
+    }
+  ]
+}
